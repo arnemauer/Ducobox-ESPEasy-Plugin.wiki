@@ -1,4 +1,4 @@
- # Data uit Ducobox
+De volgende variabelen zijn beschikbaar bij de RF gateway:
 
 * FLOW_PERCENTAGE: snelheid van de ventilator 0 - 100%
 * DUCO_STATUS: status (zie tabel)
