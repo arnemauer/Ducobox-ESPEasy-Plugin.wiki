@@ -1,6 +1,6 @@
 ## Commando's:
 
-# **1. Verander ventilatiemode 
+# 1. Verander ventilatiemode 
 
 **commando**: **VENTMODE**,**_mode_**,**_override_**
 
@@ -17,7 +17,7 @@ Om de unit toe te voegen aan de ducobox dient op de ducobox de 'installer mode' 
 
 Hierna kan het join commando gegeven worden aan de unit. De unit ontvangt automatisch het juiste netwerk ID en node nummer. Controleer de weblog voor eventuele fouten.
 
-Zie voor meer informatie de [handleiding van Duco.](http://www.duco.eu/Wes/CDN/1/Attachments/installatiehandleiding-DucoBox-Silent-17xxxx_636728646027307934.pdf).
+Zie voor meer informatie de [handleiding van Duco.](http://www.duco.eu/Wes/CDN/1/Attachments/installatiehandleiding-DucoBox-Silent-17xxxx_636728646027307934.pdf)
 
 # **3. Disjoin commando**: DISJOIN
 
