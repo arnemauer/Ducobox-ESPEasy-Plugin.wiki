@@ -1,4 +1,3 @@
-# Ducobox ESPEasy Plugin
 Plugin voor ESPEasy om een Ducobox Silent / Focus aan te sturen / sensoren uit te lezen. 
 Er zijn twee plugins: een ducobox RF gateway en ducobox serial gateway.
 
