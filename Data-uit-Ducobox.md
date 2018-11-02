@@ -17,6 +17,6 @@ De volgende variabelen zijn beschikbaar bij de RF gateway:
 
  # Screenshots van de ESPeasy plugin
 
-<img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots%20Duco%20Network%20Tool/ESPEASY-DUCOPLUGIN-DEVICEPAGE.png" width="500">     <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots%20Duco%20Network%20Tool/ESPEASY-DUCOPLUGIN-RFGW-TASK-SETTINGS.png" width="280">
+<img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/ESPEASY-DUCOPLUGIN-DEVICEPAGE.png" width="500">     <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/ESPEASY-DUCOPLUGIN-RFGW-TASK-SETTINGS.png" width="280">
 
     
