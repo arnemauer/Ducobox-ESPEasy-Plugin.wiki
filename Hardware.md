@@ -1,6 +1,3 @@
-**Ik heb nog een aantal complete units over. Een complete en geteste unit kost € 28,50. Mocht je interesse hebben dan kun je dat hier doorgeven:** https://goo.gl/forms/1Ybok9JMKyDsI6RI2 
-
-
 # Benodigde hardware:
 - WEMOS D1 of een ander ESP8266 variant
 
