@@ -9,3 +9,5 @@
 |3 - Ground (with resistor) |x       | Ground                                            |  
 |4 - Ground                 |GND     | Ground connection                                 |
 |5 - 3.3v power             |x       | Power from ducobox (don't use)                    |
+
+![alt text](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/DUCOBOX-CONNECTOR.jpg)
