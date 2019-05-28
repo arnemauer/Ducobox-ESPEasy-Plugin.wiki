@@ -25,8 +25,11 @@ Click 'Ok'
 
 Switch Type: "Selector"
 Switch Icon: "Fan"
+
 Protected: "Off"
+
 Hide Off level: "On"
+
 Selector Levels:
 <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/domoticz-selector-level.jpg" width="500">
 
