@@ -19,7 +19,7 @@ Name: "VentilationMode" (this name is displayed on the dashboard etc.)
 Sensor type: "Switch"
 Click 'Ok'
  
-**4. **
+**4. Change settings of ventilationMode control device**
 * Go to Switches and find device "VentilationMode".
 * Click on "Edit"
 Switch Type: "Selector"
