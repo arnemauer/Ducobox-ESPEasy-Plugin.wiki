@@ -27,8 +27,7 @@ Switch Icon: "Fan"
 Protected: "Off"
 Hide Off level: "On"
 Selector Levels:
-IMG!
-
+<img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/domoticz-selector-level.jpg" width="500">
 
 
 
