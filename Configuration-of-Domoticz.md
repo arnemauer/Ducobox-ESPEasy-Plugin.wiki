@@ -34,9 +34,9 @@
 **Selector Levels**:
 <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/domoticz-selector-level.jpg" width="500">
 
-## **5. Create dzVents scripts**
+## **Create dzVents scripts**
 
-### Global variables script
+### 5. Global variables script
 * Firstly we need to make a script that stores a global variable. You can only have one globaldata-script! If you already have a global Data-script you can add the variables to it.
 * Go to Setup => more options => Events
 * Click on "+" to add a new automation script
@@ -65,7 +65,7 @@ return {
 
 ```
 
-### Receive new status script
+### 6. Receive new status script
 * Click on "+" to add a new automation script
 * Select "dzVents" => "Minimal"
 * Name: "DUCORF_RECEIVE_NEW_STATUS"
@@ -116,7 +116,7 @@ return {
 }
 ```
 
-### Ventilationmode changed script
+### 7. Ventilationmode changed script
 * Click on "+" to add a new automation script
 * Select "dzVents" => "Minimal"
 * Name: "DUCORF_VENTILATIONMODE_CHANGED"
@@ -154,12 +154,14 @@ return {
     	    end
 	       
 	       domoticz.log('Sending command to DUCO GW to change ventilationmode to: '..newMode , domoticz.LOG_INFO)
-	       domoticz.openURL('http://192.168.2.108/control?cmd=VENTMODE,'.. newMode ..',0')
+	       domoticz.openURL('http://192.168.XXX.XXX/control?cmd=VENTMODE,'.. newMode ..',0')
 	       domoticz.log('Ventilationmode changed in: '..device.level..'. Device mode: '.. newMode , domoticz.LOG_INFO)
         end
 	end
 }
 ```
 
+* Change 192.168.XXX.XXX to de IP-address of your DUCO Gateway.
+* Test if you can change the ventilationmode in Domoticz. If it does... do some nice home automation tricks! 
 
 
