@@ -37,7 +37,7 @@
 ## **Create dzVents scripts**
 
 ### 5. Global variables script
-* Firstly we need to make a script that stores a global variable. You can only have one globaldata-script! If you already have a global Data-script you can add the variables to it.
+* Firstly we need to make a script that stores global variables. You can only have one globaldata-script! If you already have a global Data-script you can add the variables to it.
 * Go to Setup => more options => Events
 * Click on "+" to add a new automation script
 * Select "dzVents" => "Global Data"
