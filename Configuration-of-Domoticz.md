@@ -166,6 +166,8 @@ return {
 
 ## **Configure RF gateway to send data to domoticz**
 
+### Configure gateway
+
 * Go to the ESP Easy webpage (http://192.168.x.x)
 * Go to 'Controllers' and click on 'Edit' of a controller
 * Fill in:
