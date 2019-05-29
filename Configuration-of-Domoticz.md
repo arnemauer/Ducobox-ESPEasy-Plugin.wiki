@@ -171,12 +171,15 @@ return {
 * Go to the ESP Easy webpage (http://192.168.x.x)
 * Go to 'Controllers' and click on 'Edit' of a controller
 * Fill in: \
-**Protocol**: Domoticz HTTP	 
-**Controller IP**:	192.168.2.xxx (IP of Domoticz)
-**Controller Port**: 80 (port of Domoticz)
-**Controller User**: <if you use a username for authenticating>	
-**Controller Password**: <if you use a username for authenticating>	
-**Enabled**: check!	
+**Protocol**: Domoticz HTTP	\ 
+**Controller IP**:	192.168.2.xxx (IP of Domoticz) \
+**Controller Port**: 80 (port of Domoticz) \
+**Controller User**: <if you use a username for authenticating>	\
+**Controller Password**: <if you use a username for authenticating>	\
+**Enabled**: check!	\
+
+
+
 
 
 
