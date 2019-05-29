@@ -162,11 +162,10 @@ return {
 ```
 
 * Change 192.168.XXX.XXX to de IP-address of your DUCO Gateway.
-* Test if you can change the ventilationmode in Domoticz. If it does... do some nice home automation tricks! 
 
 ## **Configure RF gateway to send data to domoticz**
 
-### Configure gateway
+### 8. Configure domoticz controller
 
 * Go to the ESP Easy webpage (http://192.168.x.x)
 * Go to 'Controllers' and click on 'Edit' of a controller
@@ -176,7 +175,27 @@ return {
 **Controller Port**: 80 (port of Domoticz) \
 **Controller User**: <if you use a username for authenticating>	\
 **Controller Password**: <if you use a username for authenticating>	\
-**Enabled**: check!	\
+**Enabled**: checked
+
+
+### 9. Find IDX
+* Go to the Domoticz controlpanel 
+* Go to Setup => Device
+* Find device 'VentilationModeReceiver' and write down the IDX.
+
+
+### 10. Configure IDX
+* Go to the ESP Easy webpage (http://192.168.x.x)
+* Go to 'Devices' 
+* Find 'DUCO ventilation remote' and click on 'Edit'
+* Check "Send to Controller"	
+* Fill the IDX of 'VentilationModeReceiver' you wrote down earlier in the field IDX
+* Click on 'Save'
+
+
+## **Test it!**
+* Test if you can change the ventilationmode in Domoticz. If it does... do some nice home automation tricks!
+* Test if you receive the new status when you manually changing the status with a duco remote. 
 
 
 
