@@ -60,8 +60,98 @@ return {
 
 * Click on "+" to add a new automation script
 * Select "dzVents" => "Minimal"
-* Replace the script with:
+* Name: "DUCORF_RECEIVE_NEW_STATUS"
+* Replace the script and save it.
 
+_DUCORF_RECEIVE_NEW_STATUS:_
+```
+return {
+	on = {
+		devices = {
+			'VentilationModeReceiver'
+		}
+	},
+	execute = function(domoticz, device) 
+	    
+        local state = 0
+        if(device.state == '0') then     state = 10
+        elseif(device.state == '1') then state = 20
+        elseif(device.state == '2') then state = 30
+        elseif(device.state == '3') then state = 40
+        elseif(device.state == '4') then state = 50
+        end
+
+        domoticz.log('!!!!!Device state ' .. device.state .. ' => ' .. state, domoticz.LOG_INFO)
+
+
+        if(state == 10) then
+            domoticz.log('Ventilatiemode wijzigen in: AUTO' , domoticz.LOG_INFO)
+        elseif(state == 20) then
+    	    domoticz.log('Ventilatiemode wijzigen in: LOW' , domoticz.LOG_INFO)
+        elseif(state == 30) then
+    	    domoticz.log('Ventilatiemode wijzigen in: MIDDLE' , domoticz.LOG_INFO)
+        elseif(state == 40) then
+    	    domoticz.log('Ventilatiemode wijzigen in: HIGH' , domoticz.LOG_INFO)
+        elseif(state == 50) then
+    	     domoticz.log('Ventilatiemode wijzigen in: NOTHOME' , domoticz.LOG_INFO)
+        else	    
+    	     domoticz.log('Ventilatiemode wijzigen in: UIT' , domoticz.LOG_INFO)
+        end
+       	
+       	domoticz.devices('VentilationMode').switchSelector(state)
+
+        -- set global variable ventilationModeChangedByDucoBox to true, so ventilation changemode script isnt sending a command to duco RF gateway
+        domoticz.globalData.ventilationModeChangedByDucoBox  = true
+        domoticz.log('Device ' .. device.name .. ' was changed', domoticz.LOG_INFO)
+        
+        end
+}
+```
+
+
+* Click on "+" to add a new automation script
+* Select "dzVents" => "Minimal"
+* Name: "DUCORF_VENTILATIONMODE_CHANGED"
+* Replace the script and save it.
+
+_DUCORF_VENTILATIONMODE_CHANGED:_
+```
+return {
+	on = {
+		devices = {
+			'VentilationMode'
+		}
+	},
+	execute = function(domoticz, device)
+        --device.dump()
+   
+   	   if(domoticz.globalData.ventilationModeChangedByDucoBox) then
+	       domoticz.log('Ventilationmode not changed because ventilationmode changed by Ducobox.', domoticz.LOG_INFO)
+           domoticz.globalData.ventilationModeChangedByDucoBox = false;
+        else
+            
+            local newMode = 0;
+            domoticz.log('Ventilationlevel: '..device.level..'. Ventilation state: '.. domoticz.devices('VentilationMode').state , domoticz.LOG_INFO)
+    
+    	    if(device.level == 10) then
+    	        newMode = 'AUTO';
+    	    elseif(device.level == 20) then
+    	        newMode = 'LOW';
+    	    elseif(device.level == 30 ) then
+    	        newMode = 'MIDDLE';
+    	    elseif(device.level == 40) then
+    	        newMode = 'HIGH';
+    	    elseif(device.level == 50 ) then
+    	        newMode = 'NOTHOME';
+    	    end
+	       
+	       domoticz.log('Sending command to DUCO GW to change ventilationmode to: '..newMode , domoticz.LOG_INFO)
+	       domoticz.openURL('http://192.168.2.108/control?cmd=VENTMODE,'.. newMode ..',0')
+	       domoticz.log('Ventilationmode changed in: '..device.level..'. Device mode: '.. newMode , domoticz.LOG_INFO)
+        end
+	end
+}
+```
 
 
 
