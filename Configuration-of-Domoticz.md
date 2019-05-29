@@ -172,6 +172,9 @@ return {
 **Protocol**: Domoticz HTTP	 
 **Controller IP**:	192.168.2.xxx (IP of Domoticz)
 **Controller Port**: 80 (port of Domoticz)
-Controller User: <if you use a username for authenticating>	
-Controller Password: <if you use a username for authenticating>	
-Enabled: check!	
+**Controller User**: <if you use a username for authenticating>	
+**Controller Password**: <if you use a username for authenticating>	
+**Enabled**: check!	
+
+
+
