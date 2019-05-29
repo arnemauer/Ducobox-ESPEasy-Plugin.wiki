@@ -29,7 +29,7 @@ Hide Off level: "On"\
 Selector Levels:
 <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/domoticz-selector-level.jpg" width="500">
 
-**5. Create dzVents scripts**
+## **5. Create dzVents scripts**
 * Firstly we need to make a script that stores a global variable. You can only have one globaldata-script! If you already have a global Data-script you can add the variables to it.
 * Go to Setup => more options => Events
 * Click on "+" to add a new automation script
