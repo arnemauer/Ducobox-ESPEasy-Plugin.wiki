@@ -170,7 +170,7 @@ return {
 
 * Go to the ESP Easy webpage (http://192.168.x.x)
 * Go to 'Controllers' and click on 'Edit' of a controller
-* Fill in:
+* Fill in: \
 **Protocol**: Domoticz HTTP	 
 **Controller IP**:	192.168.2.xxx (IP of Domoticz)
 **Controller Port**: 80 (port of Domoticz)
