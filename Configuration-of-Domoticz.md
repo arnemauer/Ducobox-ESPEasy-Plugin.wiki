@@ -3,12 +3,14 @@
 ### **1. Create dummy hardware**
 * If you already have a dummy device, skip this step and go to step 2.
 * Go to Setup -> Hardware \
+* Fill in:
 **Name**: anything, e.g. "DUMMYHARDWARE" (this name is only used internally)\
 **Type**: "Dummy (does nothing, use for virtual switches only)"
 * Click on 'Add' 
 
 ### **2. Create a sensor for receiving ventilationmode-value from DUCO gateway**
 * Click on 'Create Virtual Sensors' from the table of hardware above\
+* Fill in:
 **Name**: "VentilationModeReceiver" (this name is displayed on the dashboard etc.)\
 **Sensor type**: "Custom" \
 **Axis Label**: "mode" 
@@ -16,6 +18,7 @@
 
 ### **3. Create a sensor for controlling the ventilationmode** 
 * Click on 'Create Virtual Sensors' from the table of hardware above \
+* Fill in:
 **Name**: "VentilationMode" (this name is displayed on the dashboard etc.) \
 **Sensor type**: "Switch" 
 * Click 'Ok' 
@@ -23,6 +26,7 @@
 ### **4. Change settings of ventilationMode control device**
 * Go to Switches and find device "VentilationMode".
 * Click on "Edit"\
+* Fill in:
 **Switch Type**: "Selector"\
 **Switch Icon**: "Fan"\
 **Protected**: "Off"\
