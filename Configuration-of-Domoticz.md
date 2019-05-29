@@ -36,8 +36,31 @@ Selector Levels:
 * Select "dzVents" => "Global Data"
 * Replace the script with:
 
+```
+-- this scripts holds all the globally persistent variables and helper functions
+-- see the documentation in the wiki
+-- NOTE:
+-- THERE CAN BE ONLY ONE global_data SCRIPT in your Domoticz install.
 
+return {
+	-- global persistent data
+	data = {
+		ventilationModeChangedByDucoBox = { initial = false }
+	},
 
+	-- global helper functions
+	helpers = {
+		myHelperFunction = function(domoticz)
+			-- code
+		end
+	}
+}
+
+```
+
+* Click on "+" to add a new automation script
+* Select "dzVents" => "Minimal"
+* Replace the script with:
 
 
 
