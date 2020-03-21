@@ -82,37 +82,38 @@ return {
 	execute = function(domoticz, device) 
 	    
         local state = 0
-        if(device.state == '0') then     state = 10
-        elseif(device.state == '1') then state = 20
-        elseif(device.state == '2') then state = 30
-        elseif(device.state == '3') then state = 40
-        elseif(device.state == '4') then state = 50
-        end
-
-        domoticz.log('!!!!!Device state ' .. device.state .. ' => ' .. state, domoticz.LOG_INFO)
-
-
-        if(state == 10) then
-            domoticz.log('Ventilatiemode wijzigen in: AUTO' , domoticz.LOG_INFO)
-        elseif(state == 20) then
-    	    domoticz.log('Ventilatiemode wijzigen in: LOW' , domoticz.LOG_INFO)
-        elseif(state == 30) then
-    	    domoticz.log('Ventilatiemode wijzigen in: MIDDLE' , domoticz.LOG_INFO)
-        elseif(state == 40) then
-    	    domoticz.log('Ventilatiemode wijzigen in: HIGH' , domoticz.LOG_INFO)
-        elseif(state == 50) then
-    	     domoticz.log('Ventilatiemode wijzigen in: NOTHOME' , domoticz.LOG_INFO)
-        else	    
-    	     domoticz.log('Ventilatiemode wijzigen in: UIT' , domoticz.LOG_INFO)
-        end
-       	
-       	domoticz.devices('VentilationMode').switchSelector(state)
-
-        -- set global variable ventilationModeChangedByDucoBox to true, so ventilation changemode script isnt sending a command to duco RF gateway
-        domoticz.globalData.ventilationModeChangedByDucoBox  = true
-        domoticz.log('Device ' .. device.name .. ' was changed', domoticz.LOG_INFO)
+        local state_readable = 'UNKNOWN STATE'
         
+        if(device.state == '0') then     
+            state = 10             
+            state_readable = 'AUTO'
+        elseif(device.state == '1') then 
+            state = 20
+            state_readable = 'LOW'
+        elseif(device.state == '2') then 
+            state = 30
+            state_readable = 'MIDDLE'
+        elseif(device.state == '3') then 
+            state = 40
+            state_readable = 'HIGH'
+        elseif(device.state == '4') then 
+            state = 50
+            state_readable = 'NOTHOME'
         end
+
+        domoticz.log('Received statusupdate from gateway (' .. device.state .. ' => ' .. state ..'/' .. state_readable .. ')', domoticz.LOG_INFO)
+        
+        if(domoticz.devices('VentilationMode').level == state) then
+            domoticz.log('No new ventilation state. Not updating ' .. domoticz.devices('VentilationMode').name, domoticz.LOG_INFO)
+        else
+            domoticz.log('New ventilation state. Changing state of  ' .. domoticz.devices('VentilationMode').name, domoticz.LOG_INFO)
+            domoticz.devices('VentilationMode').switchSelector(state)
+
+            -- set global variable ventilationModeChangedByDucoBox to true, so ventilation changemode script isnt sending a command to duco RF gateway
+            domoticz.globalData.ventilationModeChangedByDucoBox  = true
+       end
+       
+    end
 }
 ```
 
