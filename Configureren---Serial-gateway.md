@@ -7,8 +7,8 @@ De serial gateway kent vijf verschillende plugins:
 <table>
 <tr>
 <td rowspan="2">Uit te lezen apparaat:</td>
-<td><strong>Ducobox</strong></td>
-<td><strong>CO2 Boxsensor</strong></td>
+<td colspan="2"><strong>Ducobox</strong></td>
+<td colspan="2"><strong>CO2 Boxsensor</strong></td>
 <td><strong>Vocht Boxsensor</strong></td>
 <td><strong>Bedieningsschakelaar <br/>
 CO₂ Ruimtesensor</strong></td>
@@ -21,9 +21,42 @@ Vocht Ruimtesensor</strong></td>
 <td></td>
 <td></td>
 <td></td>
+</tr>
+
+<tr>
+<td><strong>Plugin naam</strong></td>
+<td><strong>Serial Gateway</strong></td>
+<td><strong>DUCO Serial GW – FanSpeed</strong></td>
+<td><strong>DUCO Serial GW - Box Sensor - CO2</strong></td>
+<td><strong>DUCO Serial GW - Box Sensor - Temperature & humidity sensor</strong></td>
+<td><strong>DUCO Serial GW - External CO2 Sensor (CO2 & Temperature)</strong></td>
+<td><strong>DUCO Serial GW - External CO2 Sensor (CO2 & Temperature)</strong></td>
+<td><strong>DUCO Serial GW - External Humidity Sensor</strong></td>
+</tr>
+	 
+	
+	
+			
+	
+
+
+
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 
+
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
 
 
 <tr><td></td>
