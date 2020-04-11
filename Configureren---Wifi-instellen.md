@@ -7,7 +7,7 @@ Dit zijn adapters die minimaal 2 ampere kunnen leveren. Een aantal goede adapter
 * Samsung 
 
 ## Verbinden met je wifi netwerk
-De eerste keer dat je de gateway opstart functioneert hij als een draadloos toegangspunt met de naam “ESP_Easy_0”. Maak met je computer of smartphone verbinding met het toegangspunt en voer als wachtwoord “configesp” in. 
+De eerste keer dat je de gateway opstart functioneert hij als een draadloos toegangspunt met de naam “VENTILATION_GATEWAY_0”. Maak met je computer of smartphone verbinding met het toegangspunt en voer als wachtwoord “configesp” in. 
 
 Open daarna je webbrowser. Je komt automatisch terecht op de configuratiepagina. 
 Kom je niet op de configuratiepagina? Dan kun je de volgende url intypen: http://192.168.4.1
