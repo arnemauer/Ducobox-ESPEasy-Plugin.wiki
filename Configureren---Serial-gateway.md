@@ -47,6 +47,7 @@ Vocht Ruimtesensor</strong></td>
 </tr>
 	
 <tr>
+<td valign="top">dsds</td>
 <td valign="top"><font size="1">- Ventilationmode <br />
 - Ventilation Percentage<br />
 - Current fan value<br />
