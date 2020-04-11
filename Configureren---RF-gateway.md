@@ -13,7 +13,7 @@ Om de plugin te activeren volg je de volgende stappen:
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/add_task_select_plugin.jpg" height="200"></td></tr></table>
 
 
-### Plugin configureren
+## Plugin configureren
 * Om de plugin te configureren vul je de volgende velden in:
 **Task Settings	**
    * **Name**: geef de taak een naam (geen spaties en speciale tekens)
@@ -30,3 +30,9 @@ Om de plugin te activeren volg je de volgende stappen:
 **Data Acquisition**
    * **Send to Controller**: aanvinken als je de status wilt doorsturen naar Domoticz of een ander systeem.
    * **Interval**: Het aantal seconden tussen het versturen van de status naar Domoticz of een ander systeem.
+
+Klik op "Submit" om de instellingen op te slaan.
+
+<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/Configureren RF gateway - devicepage.png" height="200"></td></tr></table>
+
+## Plugin configureren
