@@ -2,7 +2,7 @@
 ## Extra stappen bij een zelf gecompileerde versie 
 Wanneer je geen gebruik maakt van de .bin firmware maar de broncode zelf gaat compileren dan moet je een aantal extra stappen nemen voordat je de plugins kan instellen. Zie ["Hardware RF Gateway extra stappen zelf gecompileerde firmware"](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Hardware---RF-Gateway---extra-stappen-zelf-gecompileerde-firmware).
 
-### Plugin activeren
+## Plugin activeren
 Om de plugin te activeren volg je de volgende stappen:
 
 * Ga naar het tabblad ‘**devices**’
