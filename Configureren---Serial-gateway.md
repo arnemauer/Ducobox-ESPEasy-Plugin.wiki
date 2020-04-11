@@ -22,7 +22,6 @@ Vocht Ruimtesensor</strong></sub></td>
 <td></td>
 <td></td>
 <td></td>
-<td></td>
 
 <td></td>
 
