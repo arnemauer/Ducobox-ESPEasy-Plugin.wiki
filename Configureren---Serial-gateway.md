@@ -44,20 +44,21 @@ Vocht Ruimtesensor</strong></td>
 <td>P154</td>
 <td>P155</td>
 </tr>
-	 
 	
-	
-			
-	
-
-
-
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>- Ventilationmode <br />
+- Ventilation Percentage<br />
+- Current fan value<br />
+- Countdown</td>
+<td>Fanspeed (RPM)</td>
+<td>CO2 PPM</td>
+<td>Temperatuur</td>
+<td>- Temperatuur <br />
+- Luchtvochtigheid</td>
+<td>- Temperatuur <br />
+- CO2 PPM</td>
+<td>- Temperatuur <br />
+- Luchtvochtigheid</td>
 </tr>
 
 
