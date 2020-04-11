@@ -28,7 +28,7 @@ Je komt nu automatisch op de configuratiepagina van de RF plugin.
 **Remote RF Controls**
    * **Network ID (HEX)**: NIET INVULLEN. Dit is het netwerkadres van je Ducobox. Nadat de gateway succesvol is gekoppeld zal het netwerkadres automatisch ingevuld worden.
    * **Device Address**: NIET INVULLEN. Dit is het adres van de gateway in het Ducobox netwerk. Nadat de gateway succesvol is gekoppeld zal de Ducobox automatisch een adres toewijzen aan de gateway.
-   * **Log serial messages to syslog**: optioneel - als je dit aanvinkt kun je de RF berichten van je Ducobox terugzien in de logs (voor stabiliteit uitschakelen).
+   * **Log serial messages to syslog**: zet dit aan tijdens het aanmeldproces - als je dit aanvinkt kun je de RF berichten van je Ducobox terugzien in de logs (na het aanmeldproces uitschakelen voor betere stabiliteit van de gateway).
 
 **Data Acquisition**
    * **Send to Controller**: aanvinken als je de status wilt doorsturen naar Domoticz of een ander systeem.
@@ -61,4 +61,24 @@ Activeer ‘Installer mode’ door lang gelijktijdig op 2 diagonale knoppen van 
 </td></tr>
 </table>
 
-Hierna kan het join commando gegeven worden aan de unit. De unit ontvangt automatisch het juiste netwerk ID en node nummer. Controleer de weblog voor eventuele fouten.
+### Aanmelden van de gateway op de Ducobox
+Nu kun je de gateway gaan aanmelden op het netwerk van de Ducobox.
+
+* Open op je computer in een **apart venster** de weblog. Je kan deze vinden onder het tabblad "Tools" en klik op de blauw knop **"Log"**. In de weblog kun je zien hoe het aanmeldproces verloopt en wat er op de achtergrond gebeurt. Bij problemen met het aanmelden sla je de log op en maak je een issue aan op Github.
+
+* Om het aanmeldproces te starten ga je naar het tabblad "**Devices**".
+<img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/Configureren RF gateway - join.png" width="600">
+
+* Klik op de blauwe knop **"Join"**.
+
+De gateway zal nu het aanmeldproces starten. Het aanmelden van de gateway duurt ongeveer 20 seconden. De gateway ontvangt automatisch het juiste netwerk ID en node address nummer. 
+
+* Controleer op de plugin configuratiepagina of het netwerk ID en node address nummer zijn ingevuld. Als deze gegevens niet zijn ingevuld controleer dan de weblog voor meer informatie. **Start niet opnieuw het join proces!** De Ducobox zal iedere keer wel een apparaat toevoegen aan het netwerk en blijft continu zoeken naar dit apparaat met als gevolg veel onnodig RF-verkeer en een minder stabiele Ducobox.
+
+<img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/Configureren RF gateway - join succes.png" width="600">
+
+* Zet het vinkje "**Log serial messages to syslog**" uit. 
+* Klik op "**Submit**" om de instellingen op te slaan.
+
+
+
