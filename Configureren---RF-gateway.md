@@ -14,6 +14,9 @@ Om de plugin te activeren volg je de volgende stappen:
 
 
 ## Plugin configureren
+Je komt nu automatisch op de configuratiepagina van de RF plugin.
+<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/Configureren RF gateway - devicepage.png" height="500"></td></tr></table>
+
 * Om de plugin te configureren vul je de volgende velden in:
 **Task Settings	**
    * **Name**: geef de taak een naam (geen spaties en speciale tekens)
@@ -33,7 +36,6 @@ Om de plugin te activeren volg je de volgende stappen:
 
 Klik op "Submit" om de instellingen op te slaan.
 
-<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/Configureren RF gateway - devicepage.png" height="200"></td></tr></table>
 
 ## Koppelen van de gateway aan de Ducobox
 
