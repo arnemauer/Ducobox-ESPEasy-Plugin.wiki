@@ -35,4 +35,32 @@ Klik op "Submit" om de instellingen op te slaan.
 
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/Configureren RF gateway - devicepage.png" height="200"></td></tr></table>
 
-## Plugin configureren
+## Koppelen van de gateway aan de Ducobox
+
+### Activeren "Installer mode" op de Ducobox
+Om de unit toe te voegen aan de ducobox dient op de ducobox de 'installer mode' geactiveerd te worden. Dit kan op twee manieren: via de Ducobox of via een gekoppelde afstandsbediening.
+
+<table>
+<tr><td>
+**"Installer mode" activeren via de Ducobox**
+'Installer mode' kan geactiveerd worden door de ‘INST’ knop van de DucoBox Silent in te drukken. moet je de witte deksel  Wanneer de LED op de master unit begint groen te knipperen, is ‘Installer mode’ actief. 
+
+
+</td> <td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/ducobox-installerknop.png" height="200">
+</td></tr>
+<tr><td>
+**"Installer mode" activeren via een bedieningsschakelaar**
+Activeer ‘Installer mode’ door lang gelijktijdig op 2 diagonale knoppen van een aangemelde bediening te drukken. De LED zal snel groen knipperen.
+
+</td><td> 
+<img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/ducobox-installerknop-component.png" height="200">
+
+</td></tr>
+</table>
+
+
+
+
+Dit kan ook via een bestaande component. Zie daarvoor de handleiding.
+
+Hierna kan het join commando gegeven worden aan de unit. De unit ontvangt automatisch het juiste netwerk ID en node nummer. Controleer de weblog voor eventuele fouten.
