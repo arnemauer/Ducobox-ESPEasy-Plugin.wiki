@@ -32,12 +32,12 @@ Vocht Ruimtesensor</strong></sub></td>
 <tr>
 <td><sub><strong>Plugin naam</strong></sub></td>
 <td><sub>Serial Gateway</sub></td>
-<td><sub>DUCO Serial GW – FanSpeed</sub></td>
-<td><sub>DUCO Serial GW - Box Sensor - CO2</sub></td>
-<td><sub>DUCO Serial GW - Box Sensor - Temperature & humidity sensor</sub></td>
-<td><sub>DUCO Serial GW - External CO2 Sensor (CO2 & Temperature)</sub></td>
-<td><sub>DUCO Serial GW - External CO2 Sensor (CO2 & Temperature)</sub></td>
-<td><sub>DUCO Serial GW - External Humidity Sensor</sub></td>
+<td nowrap><sub>DUCO Serial GW – FanSpeed</sub></td>
+<td nowrap><sub>DUCO Serial GW - Box Sensor - CO2</sub></td>
+<td nowrap><sub>DUCO Serial GW - Box Sensor - Temperature & humidity sensor</sub></td>
+<td nowrap><sub>DUCO Serial GW - External CO2 Sensor (CO2 & Temperature)</sub></td>
+<td nowrap><sub>DUCO Serial GW - External CO2 Sensor (CO2 & Temperature)</sub></td>
+<td nowrap><sub>DUCO Serial GW - External Humidity Sensor</sub></td>
 </tr>
 
 <tr>
@@ -52,19 +52,19 @@ Vocht Ruimtesensor</strong></sub></td>
 </tr>
 	
 <tr>
-<td valign="top"><sub>dsds</sub></td>
-<td valign="top"><sub><font size="1">- Ventilationmode <br />
+<td valign="top" nowrap><sub>dsds</sub></td>
+<td valign="top" nowrap><sub><font size="1">- Ventilationmode <br />
 - Ventilation Percentage<br />
 - Current fan value<br />
 - Countdown</font></sub></td>
-<td valign="top"><sub>Fanspeed (RPM)</sub></td>
-<td valign="top"><sub>CO2 PPM</sub></td>
-<td valign="top"><sub>Temperatuur</sub></td>
-<td valign="top"><sub>- Temperatuur <br />
+<td valign="top" nowrap><sub>Fanspeed (RPM)</sub></td>
+<td valign="top" nowrap><sub>CO2 PPM</sub></td>
+<td valign="top" nowrap><sub>Temperatuur</sub></td>
+<td valign="top" nowrap><sub>- Temperatuur <br />
 - Luchtvochtigheid</sub></td>
-<td valign="top"><sub>- Temperatuur <br />
+<td valign="top" nowrap><sub>- Temperatuur <br />
 - CO2 PPM</sub></td>
-<td valign="top"><sub>- Temperatuur <br />
+<td valign="top" nowrap><sub>- Temperatuur <br />
 - Luchtvochtigheid</sub></td>
 </tr>
 
