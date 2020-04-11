@@ -4,7 +4,7 @@ De serial gateway sluit je met een kabel aan op de Ducobox. Je creëert daarmee 
 ## Soorten plugins
 De serial gateway kent vijf verschillende plugins:
 
-<font size="2" face="Courier New" >
+<font size="1" face="Courier New" >
 <table>
 <tr>
 <td rowspan="2">Uit te lezen apparaat:</td>
