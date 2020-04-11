@@ -52,7 +52,7 @@ Vocht Ruimtesensor</strong></sub></td>
 </tr>
 	
 <tr>
-<td valign="top" nowrap><sub>dsds</sub></td>
+<td valign="top" nowrap><strong><sub>Uitgelezen waarden:</sub></strong></td>
 <td valign="top" nowrap><sub><font size="1">- Ventilationmode <br />
 - Ventilation Percentage<br />
 - Current fan value<br />
