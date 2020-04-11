@@ -89,7 +89,7 @@ Als deze gegevens niet zijn ingevuld controleer dan de weblog voor meer informat
 
 ## Activeren/deactiveren van "installer mode" vanaf de gateway
 * Ga naar het tabblad ‘**devices**’
-* Klik op "activate" achter "Installermode" om de "installer mode" op de Ducobox te activeren. 
-* Klik op "deactivate" (indien actief) achter "Installermode" om de "installer mode" op de Ducobox te deactiveren. 
+* Klik op "**activate**" achter "Installermode" om de "installer mode" op de Ducobox te activeren. 
+* Klik op "**deactivate**" (indien actief) achter "Installermode" om de "installer mode" op de Ducobox te deactiveren. 
 
 
