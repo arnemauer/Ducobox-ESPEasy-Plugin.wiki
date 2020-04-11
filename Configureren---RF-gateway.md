@@ -53,7 +53,7 @@ Om de unit toe te voegen aan de ducobox dient op de ducobox de 'installer mode' 
 Activeer ‘Installer mode’ door lang gelijktijdig op 2 diagonale knoppen van een aangemelde bediening te drukken. De LED zal snel groen knipperen.
 
 </td><td > 
-<img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/ducobox-installerknop-component.png" width="700">
+<img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/ducobox-installerknop-component.png" width="600">
 
 </td></tr>
 </table>
