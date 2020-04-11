@@ -24,14 +24,14 @@ Vocht Ruimtesensor</strong></td>
 </tr>
 
 <tr>
-<td><strong>Plugin naam</strong></td>
-<td><strong>Serial Gateway</strong></td>
-<td><strong>DUCO Serial GW – FanSpeed</strong></td>
-<td><strong>DUCO Serial GW - Box Sensor - CO2</strong></td>
-<td><strong>DUCO Serial GW - Box Sensor - Temperature & humidity sensor</strong></td>
-<td><strong>DUCO Serial GW - External CO2 Sensor (CO2 & Temperature)</strong></td>
-<td><strong>DUCO Serial GW - External CO2 Sensor (CO2 & Temperature)</strong></td>
-<td><strong>DUCO Serial GW - External Humidity Sensor</strong></td>
+<td><strong>Plugin naam</td>
+<td><strong>Serial Gateway</td>
+<td>DUCO Serial GW – FanSpeed</td>
+<td>DUCO Serial GW - Box Sensor - CO2</td>
+<td>DUCO Serial GW - Box Sensor - Temperature & humidity sensor</td>
+<td>DUCO Serial GW - External CO2 Sensor (CO2 & Temperature)</td>
+<td>DUCO Serial GW - External CO2 Sensor (CO2 & Temperature)</td>
+<td>DUCO Serial GW - External Humidity Sensor</td>
 </tr>
 	 
 	
