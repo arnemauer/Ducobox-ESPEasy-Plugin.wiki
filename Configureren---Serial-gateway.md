@@ -36,15 +36,14 @@ Vocht Ruimtesensor</strong></td>
 
 <tr>
 <td><strong>Pluginnummer</strong></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>P151</td>
+<td>P156</td>
+<td>P152</td>
+<td>P153</td>
+<td>P153</td>
+<td>P154</td>
+<td>P155</td>
 </tr>
-	
 	 
 	
 	
