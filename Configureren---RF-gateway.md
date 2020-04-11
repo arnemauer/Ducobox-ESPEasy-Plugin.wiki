@@ -42,14 +42,14 @@ Om de unit toe te voegen aan de ducobox dient op de ducobox de 'installer mode' 
 
 <table>
 <tr><td>
-**"Installer mode" activeren via de Ducobox**
+<strong>"Installer mode" activeren via de Ducobox</strong> <br />
 'Installer mode' kan geactiveerd worden door de ‘INST’ knop van de DucoBox Silent in te drukken. moet je de witte deksel  Wanneer de LED op de master unit begint groen te knipperen, is ‘Installer mode’ actief. 
 
 
 </td> <td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/ducobox-installerknop.png" height="200">
 </td></tr>
 <tr><td>
-**"Installer mode" activeren via een bedieningsschakelaar**
+<strong>"Installer mode" activeren via een bedieningsschakelaar</strong> <br />
 Activeer ‘Installer mode’ door lang gelijktijdig op 2 diagonale knoppen van een aangemelde bediening te drukken. De LED zal snel groen knipperen.
 
 </td><td> 
