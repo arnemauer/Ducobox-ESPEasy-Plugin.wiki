@@ -17,11 +17,11 @@ CO₂ Ruimtesensor</strong></sub></td>
 Vocht Ruimtesensor</strong></sub></td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td valign="middle"><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/ducobox_silent.png" width="200"></td>
+<td valign="middle"><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/boxsensor.jpg" width="200"></td>
+<td valign="middle"><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/boxsensor.jpg" width="200"></td>
+<td valign="middle"><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/bedieningsschakelaar.png" width="200"></td>
+<td valign="middle"><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/bedieningsschakelaar.png" width="200"></td>
 
 <td></td>
 
