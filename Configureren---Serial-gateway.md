@@ -17,11 +17,11 @@ CO₂ Ruimtesensor</strong></sub></td>
 Vocht Ruimtesensor</strong></sub></td>
 </tr>
 <tr>
-<td valign="middle"><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/ducobox_silent.png" style="width: 150px;"></td>
-<td valign="middle"><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/boxsensor.jpg" height="200"></td>
-<td valign="middle"><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/boxsensor.jpg" height="200"></td>
-<td valign="middle"><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/bedieningsschakelaar.png" height="200"></td>
-<td valign="middle"><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/bedieningsschakelaar.png" height="200"></td>
+<td valign="middle"><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/ducobox_silent.png"></td>
+<td valign="middle"><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/boxsensor.jpg" ></td>
+<td valign="middle"><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/boxsensor.jpg" ></td>
+<td valign="middle"><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/bedieningsschakelaar.png" ></td>
+<td valign="middle"><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/bedieningsschakelaar.png"></td>
 
 <td></td>
 
