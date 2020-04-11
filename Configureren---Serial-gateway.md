@@ -4,7 +4,7 @@ De serial gateway sluit je met een kabel aan op de Ducobox. Je creëert daarmee 
 ## Soorten plugins
 De serial gateway kent vijf verschillende plugins:
 
-<font size="1" face="Courier New" >
+
 <table>
 <tr>
 <td rowspan="2">Uit te lezen apparaat:</td>
@@ -47,10 +47,10 @@ Vocht Ruimtesensor</strong></td>
 </tr>
 	
 <tr>
-<td valign="top">- Ventilationmode <br />
+<td valign="top"><font size="1">- Ventilationmode <br />
 - Ventilation Percentage<br />
 - Current fan value<br />
-- Countdown</td>
+- Countdown</font></td>
 <td valign="top">Fanspeed (RPM)</td>
 <td valign="top">CO2 PPM</td>
 <td valign="top">Temperatuur</td>
