@@ -5,7 +5,19 @@ De serial gateway sluit je met een kabel aan op de Ducobox. Je creëert daarmee 
 De serial gateway kent vijf verschillende plugins:
 
 <table>
-<tr><td></td></tr>
+<tr>
+<td rowspan="2">Uit te lezen apparaat:</td>
+<td><strong>Ducobox</strong></td>
+<td><strong>CO2 Boxsensor</strong></td>
+<td><strong>Vocht Boxsensor</strong></td>
+<td><strong>Bedieningsschakelaar <br/>
+CO₂ Ruimtesensor</strong></td>
+<td><strong>Bedieningsschakelaar<br/>
+Vocht Ruimtesensor</strong></td>
+</tr>
+
+
+
 <tr><td></td></tr>
 <tr><td></td></tr>
 
