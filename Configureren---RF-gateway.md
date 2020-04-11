@@ -73,12 +73,23 @@ Nu kun je de gateway gaan aanmelden op het netwerk van de Ducobox.
 
 De gateway zal nu het aanmeldproces starten. Het aanmelden van de gateway duurt ongeveer 20 seconden. De gateway ontvangt automatisch het juiste netwerk ID en node address nummer. 
 
-* Controleer op de plugin configuratiepagina of het netwerk ID en node address nummer zijn ingevuld. Als deze gegevens niet zijn ingevuld controleer dan de weblog voor meer informatie. **Start niet opnieuw het join proces!** De Ducobox zal iedere keer wel een apparaat toevoegen aan het netwerk en blijft continu zoeken naar dit apparaat met als gevolg veel onnodig RF-verkeer en een minder stabiele Ducobox.
+* Controleer op de plugin configuratiepagina of het netwerk ID en node address nummer zijn ingevuld. 
+Als deze gegevens niet zijn ingevuld controleer dan de weblog voor meer informatie. **Start niet opnieuw het join proces!** De Ducobox zal iedere keer wel een apparaat toevoegen aan het netwerk en blijft continu zoeken naar dit apparaat met als gevolg veel onnodig RF-verkeer en een minder stabiele Ducobox.
 
 <img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/Configureren RF gateway - join succes.png" width="600">
 
 * Zet het vinkje "**Log serial messages to syslog**" uit. 
 * Klik op "**Submit**" om de instellingen op te slaan.
 
+## Aansturen ventilatiestand
+* Ga naar het tabblad ‘**devices**’
+* Klik op "**HIGH**", "**MID**", "**LOW**" of "**AUTO**" om de ventilatiestand te wijzigen. 
+
+<img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/Configureren RF gateway - knoppen.png" width="600">
+
+## Activeren/deactiveren van "installer mode" vanaf de gateway
+* Ga naar het tabblad ‘**devices**’
+* Klik op "activate" achter "Installermode" om de "installer mode" op de Ducobox te activeren. 
+* Klik op "deactivate" (indien actief) achter "Installermode" om de "installer mode" op de Ducobox te deactiveren. 
 
 
