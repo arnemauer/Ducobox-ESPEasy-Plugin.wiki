@@ -15,10 +15,18 @@ Om de plugin te activeren volg je de volgende stappen:
 
 ### Plugin configureren
 * Om de plugin te configureren vul je de volgende velden in:
+**Task Settings	**
    * **Name**: geef de taak een naam (geen spaties en speciale tekens)
    * **Enabled**: vink dit vak aan
+**Sensor**
    * **GPIO ← Interrupt pin (CC1101)**: pin waarop de interrupt van de CC1101 binnenkomt (standaard GPIO-5 (D1) )
    * **GPIO → Status LED**: pin waarop de interrupt van de CC1101 binnenkomt (Blauwe led = GPIO-5 (D2), Groene led = GPIO-0 (D3) )
-   * **Log serial messages to syslog**: optioneel - als je dit aanvinkt kun je de seriële berichten van je Ducobox terugzien in de logs
-   * **Send to Controller**: niet aanvinken! De plugin zorgt er zelf voor dat de waardes naar Domoticz worden gestuurd.
-   * **Interval**: Het aantal seconden tussen het opvragen van de status aan de Ducobox.
+
+**Remote RF Controls**
+   * **Network ID (HEX):**: NIET INVULLEN. Dit is het netwerkadres van je Ducobox. Nadat de gateway succesvol is gekoppeld zal het netwerkadres automatisch ingevuld worden.
+   * **Device Address:	**: NIET INVULLEN. Dit is het adres van de gateway in het Ducobox netwerk. Nadat de gateway succesvol is gekoppeld zal de Ducobox automatisch een adres toewijzen aan de gateway.
+   * **Log serial messages to syslog**: optioneel - als je dit aanvinkt kun je de RF berichten van je Ducobox terugzien in de logs (voor stabiliteit uitschakelen).
+
+**Data Acquisition**
+   * **Send to Controller**: aanvinken als je de status wilt doorsturen naar Domoticz of een ander systeem.
+   * **Interval**: Het aantal seconden tussen het versturen van de status naar Domoticz of een ander systeem.
