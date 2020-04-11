@@ -25,62 +25,61 @@ Vocht Ruimtesensor</strong></sub></td>
 </tr>
 
 <tr>
-<td><strong>Plugin naam</strong></td>
-<td>Serial Gateway</td>
-<td>DUCO Serial GW – FanSpeed</td>
-<td>DUCO Serial GW - Box Sensor - CO2</td>
-<td>DUCO Serial GW - Box Sensor - Temperature & humidity sensor</td>
-<td>DUCO Serial GW - External CO2 Sensor (CO2 & Temperature)</td>
-<td>DUCO Serial GW - External CO2 Sensor (CO2 & Temperature)</td>
-<td>DUCO Serial GW - External Humidity Sensor</td>
+<td><sub><strong>Plugin naam</strong></sub></td>
+<td><sub>Serial Gateway</sub></td>
+<td><sub>DUCO Serial GW – FanSpeed</sub></td>
+<td><sub>DUCO Serial GW - Box Sensor - CO2</sub></td>
+<td><sub>DUCO Serial GW - Box Sensor - Temperature & humidity sensor</sub></td>
+<td><sub>DUCO Serial GW - External CO2 Sensor (CO2 & Temperature)</sub></td>
+<td><sub>DUCO Serial GW - External CO2 Sensor (CO2 & Temperature)</sub></td>
+<td><sub>DUCO Serial GW - External Humidity Sensor</sub></td>
 </tr>
 
 <tr>
-<td valign="top"><strong>Pluginnummer</strong></td>
-<td valign="top">P151</td>
-<td valign="top">P156</td>
-<td valign="top">P152</td>
-<td valign="top">P153</td>
-<td valign="top">P153</td>
-<td valign="top">P154</td>
-<td valign="top">P155</td>
+<td valign="top"><sub><strong>Pluginnummer</strong></sub></td>
+<td valign="top"><sub>P151</sub></td>
+<td valign="top"><sub>P156</sub></td>
+<td valign="top"><sub>P152</sub></td>
+<td valign="top"><sub>P153</sub></td>
+<td valign="top"><sub>P153</sub></td>
+<td valign="top"><sub>P154</sub></td>
+<td valign="top"><sub>P155</sub></td>
 </tr>
 	
 <tr>
-<td valign="top">dsds</td>
-<td valign="top"><font size="1">- Ventilationmode <br />
+<td valign="top"><sub>dsds</sub></td>
+<td valign="top"><sub><font size="1">- Ventilationmode <br />
 - Ventilation Percentage<br />
 - Current fan value<br />
-- Countdown</font></td>
-<td valign="top">Fanspeed (RPM)</td>
-<td valign="top">CO2 PPM</td>
-<td valign="top">Temperatuur</td>
-<td valign="top">- Temperatuur <br />
-- Luchtvochtigheid</td>
-<td valign="top">- Temperatuur <br />
-- CO2 PPM</td>
-<td valign="top">- Temperatuur <br />
-- Luchtvochtigheid</td>
+- Countdown</font></sub></td>
+<td valign="top"><sub>Fanspeed (RPM)</sub></td>
+<td valign="top"><sub>CO2 PPM</sub></td>
+<td valign="top"><sub>Temperatuur</sub></td>
+<td valign="top"><sub>- Temperatuur <br />
+- Luchtvochtigheid</sub></td>
+<td valign="top"><sub>- Temperatuur <br />
+- CO2 PPM</sub></td>
+<td valign="top"><sub>- Temperatuur <br />
+- Luchtvochtigheid</sub></td>
 </tr>
 
 
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td></sub></td>
+<td></sub></td>
+<td></sub></td>
+<td></sub></td>
+<td></sub></td>
 </tr>
 
 
-<tr><td></td>
+<tr><td></sub></td>
 
 </tr>
 
-<tr><td></td></tr>
-<tr><td></td></tr>
+<tr><td></sub></td></tr>
+<tr><td></sub></td></tr>
 </table>
-</font>
 
 
 **DUCO Serial Gateway (P151)** 
