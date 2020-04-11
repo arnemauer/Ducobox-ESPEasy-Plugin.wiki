@@ -15,11 +15,20 @@ CO₂ Ruimtesensor</strong></td>
 <td><strong>Bedieningsschakelaar<br/>
 Vocht Ruimtesensor</strong></td>
 </tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
 
 
 
-<tr><td></td></tr>
-<tr><td></td></tr>
+<tr><td></td>
+
+</tr>
 
 <tr><td></td></tr>
 <tr><td></td></tr>
