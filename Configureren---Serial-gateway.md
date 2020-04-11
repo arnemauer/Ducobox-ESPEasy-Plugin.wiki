@@ -4,6 +4,7 @@ De serial gateway sluit je met een kabel aan op de Ducobox. Je creëert daarmee 
 ## Soorten plugins
 De serial gateway kent vijf verschillende plugins:
 
+<font size="2" face="Courier New" >
 <table>
 <tr>
 <td rowspan="2">Uit te lezen apparaat:</td>
@@ -78,7 +79,7 @@ Vocht Ruimtesensor</strong></td>
 <tr><td></td></tr>
 <tr><td></td></tr>
 </table>
-
+</font>
 
 
 **DUCO Serial Gateway (P151)** 
