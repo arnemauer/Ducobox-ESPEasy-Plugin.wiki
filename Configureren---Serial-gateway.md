@@ -8,7 +8,7 @@ De serial gateway kent vijf verschillende plugins:
 <table>
 <tr>
 <td rowspan="2"><sub>Uit te lezen apparaat:</sub></td>
-<td><sub><strong>Ducobox</strong></sub></td>
+<td colspan="2"><sub><strong>Ducobox</strong></sub></td>
 <td colspan="2"><sub><strong>CO2 Boxsensor</strong></sub></td>
 <td><sub><strong>Vocht Boxsensor</strong></sub></td>
 <td><sub><strong>Bedieningsschakelaar <br/>
