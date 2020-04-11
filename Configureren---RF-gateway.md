@@ -34,7 +34,8 @@ Je komt nu automatisch op de configuratiepagina van de RF plugin.
    * **Send to Controller**: aanvinken als je de status wilt doorsturen naar Domoticz of een ander systeem.
    * **Interval**: Het aantal seconden tussen het versturen van de status naar Domoticz of een ander systeem.
 
-Klik op "Submit" om de instellingen op te slaan.
+
+* Klik op "**Submit**" om de instellingen op te slaan.
 
 
 ## Koppelen van de gateway aan de Ducobox
@@ -59,10 +60,5 @@ Activeer ‘Installer mode’ door lang gelijktijdig op 2 diagonale knoppen van 
 
 </td></tr>
 </table>
-
-
-
-
-Dit kan ook via een bestaande component. Zie daarvoor de handleiding.
 
 Hierna kan het join commando gegeven worden aan de unit. De unit ontvangt automatisch het juiste netwerk ID en node nummer. Controleer de weblog voor eventuele fouten.
