@@ -23,8 +23,8 @@ Om de plugin te activeren volg je de volgende stappen:
    * **GPIO → Status LED**: pin waarop de interrupt van de CC1101 binnenkomt (Blauwe led = GPIO-5 (D2), Groene led = GPIO-0 (D3) )
 
 **Remote RF Controls**
-   * **Network ID (HEX):**: NIET INVULLEN. Dit is het netwerkadres van je Ducobox. Nadat de gateway succesvol is gekoppeld zal het netwerkadres automatisch ingevuld worden.
-   * **Device Address:	**: NIET INVULLEN. Dit is het adres van de gateway in het Ducobox netwerk. Nadat de gateway succesvol is gekoppeld zal de Ducobox automatisch een adres toewijzen aan de gateway.
+   * **Network ID (HEX)**: NIET INVULLEN. Dit is het netwerkadres van je Ducobox. Nadat de gateway succesvol is gekoppeld zal het netwerkadres automatisch ingevuld worden.
+   * **Device Address**: NIET INVULLEN. Dit is het adres van de gateway in het Ducobox netwerk. Nadat de gateway succesvol is gekoppeld zal de Ducobox automatisch een adres toewijzen aan de gateway.
    * **Log serial messages to syslog**: optioneel - als je dit aanvinkt kun je de RF berichten van je Ducobox terugzien in de logs (voor stabiliteit uitschakelen).
 
 **Data Acquisition**
