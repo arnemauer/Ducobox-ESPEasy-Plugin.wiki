@@ -44,6 +44,7 @@ De volgende bedieningsschakelaars worden ondersteunt:
 ### 2.3.1 Configureren van Serial gateway plugin
 
 ### Seriële poort uitschakelen
+**LET OP: sinds 01-01-2020 dien je het vinkje wel in te schakelen! Sluit pas de gateway aan op de Ducobox nadat je de plugins hebt geconfigureerd!**
 Standaard reageert ESPeasy op commando’s die over de seriele poort worden verstuurd. Om te voorkomen dat ESPeasy gaat reageren op de informatie die de Ducobox verstuurt moeten we die functie uitschakelen.   
 * Ga naar het tabblad '**Tools**' en klik op '**Advanced**'. 
 * Vul de volgende velden in:
