@@ -5,5 +5,5 @@
   * **Configuratie**
     * [Wifi instellen](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Wifi-instellen)
     * [RF gateway](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---RF-gateway)
-    * [Serial gateway](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Hardware---Serial-Gateway)
+    * [Serial gateway](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Serial-gateway)
   * [Duco Network Tool](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/DUCO-Network-tool)
