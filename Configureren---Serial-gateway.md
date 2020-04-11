@@ -35,29 +35,29 @@ Vocht Ruimtesensor</strong></td>
 </tr>
 
 <tr>
-<td><strong>Pluginnummer</strong></td>
-<td>P151</td>
-<td>P156</td>
-<td>P152</td>
-<td>P153</td>
-<td>P153</td>
-<td>P154</td>
-<td>P155</td>
+<td valign="top"><strong>Pluginnummer</strong></td>
+<td valign="top">P151</td>
+<td valign="top">P156</td>
+<td valign="top">P152</td>
+<td valign="top">P153</td>
+<td valign="top">P153</td>
+<td valign="top">P154</td>
+<td valign="top">P155</td>
 </tr>
 	
 <tr>
-<td>- Ventilationmode <br />
+<td valign="top">- Ventilationmode <br />
 - Ventilation Percentage<br />
 - Current fan value<br />
 - Countdown</td>
-<td>Fanspeed (RPM)</td>
-<td>CO2 PPM</td>
-<td>Temperatuur</td>
-<td>- Temperatuur <br />
+<td valign="top">Fanspeed (RPM)</td>
+<td valign="top">CO2 PPM</td>
+<td valign="top">Temperatuur</td>
+<td valign="top">- Temperatuur <br />
 - Luchtvochtigheid</td>
-<td>- Temperatuur <br />
+<td valign="top">- Temperatuur <br />
 - CO2 PPM</td>
-<td>- Temperatuur <br />
+<td valign="top">- Temperatuur <br />
 - Luchtvochtigheid</td>
 </tr>
 
