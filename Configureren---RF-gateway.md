@@ -7,15 +7,15 @@ Om de plugin te activeren volg je de volgende stappen:
 
 * Ga naar het tabblad ‘**devices**’
 * Klik op ‘**Edit**’ bij een van de taken die leeg zijn
-<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/add_task.jpg" height="300"></td></tr></table>
+<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/add_task.jpg" width="500"></td></tr></table>
 
 * Selecteer in de dropdown lijst ‘**DUCO Ventilation remote**’
-<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/add_task_select_plugin.jpg" height="200"></td></tr></table>
+<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/add_task_select_plugin.jpg" width="500"></td></tr></table>
 
 
 ## Plugin configureren
 Je komt nu automatisch op de configuratiepagina van de RF plugin.
-<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/Configureren RF gateway - devicepage.png" height="500"></td></tr></table>
+<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/Configureren RF gateway - devicepage.png" width="500"></td></tr></table>
 
 * Om de plugin te configureren vul je de volgende velden in:
 **Task Settings	**
