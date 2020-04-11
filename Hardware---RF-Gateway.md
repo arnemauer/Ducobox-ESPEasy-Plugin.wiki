@@ -1,14 +1,9 @@
+Voor het communiceren met de Ducobox heb je een ESP8266 (bijvoorbeeld een WEMOS D1) en een Texas Instruments CC1101 radio module op 868mhz nodig. Deze module kun je op diverse websites aanschaffen. Let er bij het kopen van een radio module op dat je een module koopt voor 868mhz. Er zijn namelijk ook modules voor 315mhz, 433mhz en 915mhz. Deze zijn niet bruikbaar voor het aansturen van je Ducobox. De CC1101 module sluit je volgens onderstaand schema.
+
 # Benodigde hardware:
 - WEMOS D1 of een ander ESP8266 variant
+- CC1101 868Mhz transmitter
 
-- Voor RF gateway: 
-   * CC1101 868Mhz transmitter
-   * 868Mhz SMA antenne
-   * SMA Female Jack Connector For 1.6mm Solder Edge PCB Straight Mount 
-
-- Voor Serial gateway: 
-   * Mini Micro JST 2.0 PH 5-Pin Connector plug met Draden
-   * PJ-307 3.5mm Stereo Jack Socket Audio Jack Connector PCB - 5PIN 
 
 |CC11xx pin    |ESP pins|Description                                        |
 |:-------------|:-------|:--------------------------------------------------|
@@ -20,9 +15,4 @@
 |6 - GDO2      |04=D1 (GPIO5)   |output as a symbol of receiving or sending data    |
 |7 - GDO0      |X       |output as a symbol of receiving or sending data    |
 |8 - CSN       |15=D8 (GPIO15)  |Chip select / (SPI_SS)                             |
-
-
-
-
-![alt text](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/HARDWARE.jpg)
 
