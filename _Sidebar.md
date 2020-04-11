@@ -3,8 +3,8 @@
     * [RF gateway](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Hardware---RF-Gateway)
     * [Serial Gateway](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Usage%3A-Tutorial-mode)
 
-  * [Configuratie](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Usage)
-    * [Wifi instellen](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Usage%3A-Tutorial-mode)
-    * [RF gateway](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Usage%3A-Command-line-modifiers)
-    * [Serial gateway](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Usage%3A-Init-mode)
-  * [Duco Network Tool](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Roadmap)
+  * Configuratie
+    * [Wifi instellen](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Wifi-instellen)
+    * [RF gateway](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Hardware---RF-Gateway)
+    * [Serial gateway](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Hardware---Serial-Gateway)
+  * [Duco Network Tool](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/DUCO-Network-tool)
