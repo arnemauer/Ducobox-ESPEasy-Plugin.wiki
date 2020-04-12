@@ -34,7 +34,7 @@ Vocht Ruimtesensor</strong></sub></td>
 <td><sub>Serial Gateway</sub></td>
 <td nowrap><sub>FanSpeed</sub></td>
 <td nowrap><sub>Box Sensor - CO2</sub></td>
-<td nowrap><sub>Box Sensor - Temperature & humidity sensor</sub></td>
+<td colspan="2" nowrap><sub>Box Sensor - Temperature & humidity sensor</sub></td>
 <td nowrap><sub>External CO2 Sensor (CO2 & Temperature)</sub></td>
 <td nowrap><sub>External CO2 Sensor (CO2 & Temperature)</sub></td>
 <td nowrap><sub>External Humidity Sensor</sub></td>
@@ -45,7 +45,7 @@ Vocht Ruimtesensor</strong></sub></td>
 <td valign="top"><sub>P151</sub></td>
 <td valign="top"><sub>P156</sub></td>
 <td valign="top"><sub>P152</sub></td>
-<td valign="top"><sub>P153</sub></td>
+<td colspan="2" valign="top"><sub>P153</sub></td>
 <td valign="top"><sub>P153</sub></td>
 <td valign="top"><sub>P154</sub></td>
 <td valign="top"><sub>P155</sub></td>
