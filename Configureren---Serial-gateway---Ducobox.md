@@ -1,9 +1,10 @@
 # Configureren van Serial gateway plugin (P151)
 
-### Seriële poort en logging inschakelen
-**Seriële poort inschakelen:** Voor het communiceren met de Ducobox maakt de gateway gebruik van de seriële verbinding. Bij oudere firmwares (voor 01-01-2020) moest dit vinkje uitgeschakeld zijn, bij nieuwe firmwares moet dit vinkje aangevinkt zijn (staat standaard aan). 
+## Seriële poort en logging inschakelen
+**Seriële poort inschakelen:** Voor het communiceren met de Ducobox maakt de gateway gebruik van de seriële verbinding. Bij oudere firmwares (voor 01-01-2020) moest dit vinkje uitgeschakeld zijn, bij nieuwe firmwares moet dit vinkje aangevinkt zijn (staat standaard aan).
+<br />
 
-**Seriele logging uitschakelen: **Om te voorkomen dat gateway logging informatie over de seriële verbinding naar de Ducobox gaat versturen moet seriële logging uitgeschakeld worden. 
+**Seriële logging uitschakelen:** Om te voorkomen dat gateway logging informatie over de seriële verbinding naar de Ducobox gaat versturen moet seriële logging uitgeschakeld worden. 
   
 * Ga naar het tabblad '**Tools**' en klik op '**Advanced**'. 
 * Vul de volgende velden in:
@@ -14,7 +15,7 @@
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/tools_advanced_serial_settings.jpg" height="300"></td></tr></table>
 
 
-### Plugin activeren
+## Plugin activeren
 Om de plugin te activeren volg je de volgende stappen:
 
 * Ga naar het tabblad ‘**devices**’
@@ -25,7 +26,7 @@ Om de plugin te activeren volg je de volgende stappen:
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/add_task_select_plugin.jpg" height="200"></td></tr></table>
 
 
-### Plugin configureren
+## Plugin configureren
 * Om de plugin te configureren vul je de volgende velden in:
    * **Name**: geef de taak een naam (geen spaties en speciale tekens)
    * **Enabled**: vink dit vak aan
