@@ -91,7 +91,7 @@ Vocht Ruimtesensor</strong></sub></td>
 * [DucoBox Silent](https://www.duco.eu/nl-nl-producten/nl-nl-luchtafvoer/nl-nl-ventilatieboxen-en-ventilatiewarmtepompen/nl-nl-ducoboxsilent)
 
 
-**Plugin 2: Box Sensor - CO2 ((P152) & ** 
+**Plugin 2: Box Sensor - CO2 (P152) & ** .
 **Plugin 3: Box Sensor - Box Sensor - Temperature & humidity sensor (P153):**
 Duco heeft een aantal boxsensoren die met een kabel aangesloten worden op de Ducobox. Deze boxsensoren kunnen elk afzonderlijk in een specifieke kanaalopening van de afvoerbox geklikt worden. Er is een CO2 boxsensor en een vocht boxsensor. Door deze plugin meerdere keren te activeren kun je meerdere boxsensoren uitlezen. De volgende boxsensors worden ondersteunt:
 
