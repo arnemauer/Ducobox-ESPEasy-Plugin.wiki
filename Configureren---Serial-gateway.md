@@ -37,7 +37,6 @@ Vocht Ruimtesensor</strong></sub></td>
 <td nowrap><sub>Box Sensor - Temperature <br />& humidity sensor</sub></td>
 <td nowrap><sub>Box Sensor - Temperature <br />& humidity sensor</sub></td>
 <td nowrap><sub>External CO2 Sensor (CO2 & Temperature)</sub></td>
-<td nowrap><sub>External CO2 Sensor (CO2 & Temperature)</sub></td>
 <td nowrap><sub>External Humidity Sensor</sub></td>
 </tr>
 
