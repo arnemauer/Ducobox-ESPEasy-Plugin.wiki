@@ -40,7 +40,7 @@ Om de plugin te activeren volg je de volgende stappen:
    * **IDX Ducobox status**: vul bij het IDX in van het apparaat wat je in Domoticz hebt aangemaakt
 
 
-<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/serial_gw_configuration.jpg" height="300"></td></tr></table>
+<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/sergw_configureren_main.png" height="300"></td></tr></table>
 
 Klik op ‘**Submit**’ om de gegevens op te slaan.
 Op het tabblad 'devices' zie je nu de plugin staan:
