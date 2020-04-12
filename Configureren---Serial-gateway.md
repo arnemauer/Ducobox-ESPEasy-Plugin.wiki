@@ -94,6 +94,7 @@ Deze plugin leest data over de ducobox zelf uit. Je kan hiermee de flow oftewel 
 
 
 **Plugin 2: DUCO Serial GW - Box Sensor - CO2 (koolstofdioxide in PPM) (P152)**
+
 **Plugin 3: DUCO Serial GW - Box Sensor - CO2 (temperatuur) & luchtvochtigheidssensor (temperatuur en luchtvochtigheid) (P153)**
 
 Duco heeft een aantal boxsensoren die met een kabel aangesloten worden op de Ducobox. Deze boxsensoren kunnen elk afzonderlijk in een specifieke kanaalopening van de afvoerbox geklikt worden. Er is een CO2 boxsensor en een vocht boxsensor. Door deze plugin meerdere keren te activeren kun je meerdere boxsensoren uitlezen. De volgende boxsensors worden ondersteunt:
