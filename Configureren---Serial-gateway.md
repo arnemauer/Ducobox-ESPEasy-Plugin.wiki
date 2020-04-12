@@ -70,8 +70,9 @@ Vocht Ruimtesensor</strong></sub></td>
 <td><sub><strong>Opmerking:</strong></sub></td>
 <td align="center"><sub>Activeer deze plugin meerdere keren om de verschillende waarden uit te lezen. Minimaal één plugin moet de waarde 'Ventilationmode (main plugin)' uitlezen. Deze plugin vraagt alle waardes uit via de seriële verbinding.</sub></td>
 <td align="center"><sub><strong></strong></sub></td>
+<td align="center"><sub>De CO2 boxsensor leest alleen de temperatuur uit. De waarde voor de luchtvochtigheid blijft daarom op 0.</sub></td>
 
-<td colspan="2" align="center"><sub><strong>CO2 Boxsensor</strong></sub></td>
+<td align="center"><sub><strong></strong></sub></td>
 <td align="center"><sub><strong>Vocht Boxsensor</strong></sub></td>
 <td align="center"><sub><strong>Bedieningsschakelaar <br/>
 CO₂ Ruimtesensor</strong></sub></td>
