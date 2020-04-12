@@ -52,9 +52,9 @@ Vocht Ruimtesensor</strong></sub></td>
 - Ventilation Percentage<br />
 - Current fan value<br />
 - Countdown</font></sub></td>
-<td valign="top" nowrap><sub>Fanspeed (RPM)</sub></td>
-<td valign="top" nowrap><sub>CO2 PPM</sub></td>
-<td valign="top" nowrap><sub>Temperatuur</sub></td>
+<td valign="top" nowrap><sub>- Fanspeed (RPM)</sub></td>
+<td valign="top" nowrap><sub>- CO2 PPM</sub></td>
+<td valign="top" nowrap><sub>- Temperatuur</sub></td>
 <td valign="top" nowrap><sub>- Temperatuur <br />
 - Luchtvochtigheid</sub></td>
 <td valign="top" nowrap><sub>- Temperatuur <br />
