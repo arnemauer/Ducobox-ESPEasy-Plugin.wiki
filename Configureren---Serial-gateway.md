@@ -2,8 +2,7 @@
 De serial gateway sluit je met een kabel aan op de Ducobox. Je creëert daarmee een seriële verbinding tussen de gateway en de Ducobox. Hierdoor is informatie op te vragen zoals de huidige status, de ingestelde snelheid van de ventilator, de CO2 waarde van een CO2 sensor en de temperatuur van een CO2 sensor. Het is helaas niet mogelijk om via de seriële verbinding de ventilatiemodus aan te passen. Als je de ventilatiemodus wilt wijzigen dan heb je daarvoor de [RF Gateway](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Hardware---RF-Gateway) nodig.
 
 ## Soorten plugins
-De serial gateway kent vijf verschillende plugins:
-
+De serial gateway kent vijf verschillende plugins. Afhankelijk van de apparaten die je uitleest moet je één of meerdere plugins activeren. Voor het uitlezen van alle waarden uit de Ducobox moet je bijvoorbeeld de Serial Gateway-plugin vier keer activeren.
 
 <table>
 <tr>
