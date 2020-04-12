@@ -4,7 +4,7 @@ De serial gateway sluit je met een kabel aan op de Ducobox. Je creëert daarmee 
 ## Soorten plugins
 De serial gateway kent vijf verschillende plugins. Afhankelijk van de apparaten die je uitleest moet je één of meerdere plugins activeren. Voor het uitlezen van alle waarden uit de Ducobox moet je bijvoorbeeld de Serial Gateway-plugin vier keer activeren.
 
-<table>
+<table cellspacing="0">
 <tr>
 <td rowspan="2"><sub><strong>Uit te lezen apparaat:</strong></sub></td>
 <td colspan="2" align="center"><sub><strong>Ducobox</strong></sub></td>
