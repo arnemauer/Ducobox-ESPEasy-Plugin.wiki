@@ -77,13 +77,19 @@ Vocht Ruimtesensor</strong></sub></td>
 <td align="center" valign="top"><sub></sub></td>
 </tr>
 
+<tr>
+<td><sub><strong>Configuratie:</strong></sub></td>
+<td align="center" valign="top" colspan="2"><sub>[Klik hier voor de configuratiehandleiding](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/)</sub></td>"
+<td align="center" valign="top" colspan="2"><sub>[Klik hier voor de configuratiehandleiding](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/)</sub></td>"
 
-<tr><td></sub></td>
+
+<td align="center" valign="top"><sub><strong>[Klik hier voor de configuratiehandleiding](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/)</strong></sub></td>
+<td align="center" valign="top"><sub><strong>[Klik hier voor de configuratiehandleiding](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/)</strong></sub></td>
+<td align="center" valign="top"><sub><strong>[Klik hier voor de configuratiehandleiding](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/)</strong></sub></td>
 
 </tr>
 
-<tr><td></sub></td></tr>
-<tr><td></sub></td></tr>
+
 </table>
 
 
