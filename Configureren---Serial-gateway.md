@@ -22,11 +22,6 @@ Vocht Ruimtesensor</strong></sub></td>
 <td valign="middle"><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/boxsensor.jpg" width="100" /></td>
 <td valign="middle"><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/bedieningsschakelaar.png" width="100" /></td>
 <td valign="middle"><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/bedieningsschakelaar.png" width="100"/></td>
-
-<td></td>
-
-<td></td>
-
 </tr>
 
 <tr>
