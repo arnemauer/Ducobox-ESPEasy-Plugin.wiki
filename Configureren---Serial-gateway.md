@@ -87,13 +87,11 @@ Vocht Ruimtesensor</strong></sub></td>
 </table>
 
 
-### Plugin 1: DUCO Serial Gateway (P151)
-
-Deze plugin leest data over de ducobox zelf uit. Je kan hiermee de flow oftewel de snelheid van de ventilator (0 - 100%) uitlezen en de ventilatiestand (auto,laag,midden,hoog). De volgende ducoboxen worden ondersteunt:
+**Plugin 1: DUCO Serial Gateway (P151)**: Deze plugin leest data over de ducobox zelf uit. Je kan hiermee de flow oftewel de snelheid van de ventilator (0 - 100%) uitlezen en de ventilatiestand (auto,laag,midden,hoog). De volgende ducoboxen worden ondersteunt:
 * [DucoBox Silent](https://www.duco.eu/nl-nl-producten/nl-nl-luchtafvoer/nl-nl-ventilatieboxen-en-ventilatiewarmtepompen/nl-nl-ducoboxsilent)
 
 
-### Plugin 2: Box Sensor - CO2 ((P152) & Plugin 3: Box Sensor - Box Sensor - Temperature & humidity sensor (P153)
+**Plugin 2: Box Sensor - CO2 ((P152) & Plugin 3: Box Sensor - Box Sensor - Temperature & humidity sensor (P153):**
 Duco heeft een aantal boxsensoren die met een kabel aangesloten worden op de Ducobox. Deze boxsensoren kunnen elk afzonderlijk in een specifieke kanaalopening van de afvoerbox geklikt worden. Er is een CO2 boxsensor en een vocht boxsensor. Door deze plugin meerdere keren te activeren kun je meerdere boxsensoren uitlezen. De volgende boxsensors worden ondersteunt:
 
 * [CO2 Boxsensor](https://www.duco.eu/nl-nl-producten/nl-nl-luchtafvoer/nl-nl-sturingscomponenten/nl-nl-boxsensor/nl-nl-co2-boxsensor)
@@ -103,16 +101,12 @@ Duco heeft een aantal boxsensoren die met een kabel aangesloten worden op de Duc
 - Uitlezen van een luchtvochtigheidsboxsensor: activeer P153 om de temperatuur en luchtvochtigheid uit te lezen.
 
 
-### Plugin 4: DUCO Serial GW - External CO2 Sensor (P154)
-
-Er zijn diverse bedieningsschakelaars die je aan de Ducobox kan koppelen. Sommige bedieningsschakelaars hebben ook een sensor aan boord. Dit zijn de 'CO₂ Ruimtesensor - Bedieningsschakelaar' en de 'Vocht Ruimtesensor - Bedieningsschakelaar'. Alle bedieningsschakelaars vind je hier. Met deze plugin kun je de CO2 en temperatuur uitlezen van een externe CO2 schakelaar. Door deze plugin meerdere keren te activeren kun je meerdere Bedieningsschakelaars uitlezen.
+**Plugin 4: DUCO Serial GW - External CO2 Sensor (P154): **Er zijn diverse bedieningsschakelaars die je aan de Ducobox kan koppelen. Sommige bedieningsschakelaars hebben ook een sensor aan boord. Dit zijn de 'CO₂ Ruimtesensor - Bedieningsschakelaar' en de 'Vocht Ruimtesensor - Bedieningsschakelaar'. Alle bedieningsschakelaars vind je hier. Met deze plugin kun je de CO2 en temperatuur uitlezen van een externe CO2 schakelaar. Door deze plugin meerdere keren te activeren kun je meerdere Bedieningsschakelaars uitlezen.
 
 De volgende bedieningsschakelaars worden ondersteunt:
 * [Vocht Ruimtesensor - Bedieningsschakelaar](https://www.duco.eu/nl-nl-producten/nl-nl-luchtafvoer/nl-nl-sturingscomponenten/nl-nl-bedieningsschakelaar/nl-nl-bedieningmetgentegreerdevochtsensor)
 
-### Plugin 5: DUCO Serial GW - External Humidity Sensor (P155)
-
-Met deze plugin kun je het vochtheidsgehalte en temperatuur uitlezen van een vochtruimtesensor bedieningsschakelaar. Door deze plugin meerdere keren te activeren kun je meerdere Bedieningsschakelaars uitlezen.
+**Plugin 5: DUCO Serial GW - External Humidity Sensor (P155): **Met deze plugin kun je het vochtheidsgehalte en temperatuur uitlezen van een vochtruimtesensor bedieningsschakelaar. Door deze plugin meerdere keren te activeren kun je meerdere Bedieningsschakelaars uitlezen.
 
 De volgende bedieningsschakelaars worden ondersteunt:
 * [Vocht Ruimtesensor - Bedieningsschakelaar](https://www.duco.eu/nl-nl-producten/nl-nl-luchtafvoer/nl-nl-sturingscomponenten/nl-nl-bedieningsschakelaar/nl-nl-bedieningmetgentegreerdevochtsensor)
