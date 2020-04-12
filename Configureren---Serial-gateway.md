@@ -112,11 +112,12 @@ De volgende bedieningsschakelaars worden ondersteunt:
 
 
 
-## 2.3	Configureren van de plugins
+## Configureren van de plugins
 
-### 2.3.1 Configureren van Serial gateway plugin
+### Configureren van Serial gateway plugin (P151)
+**LET OP: Sluit pas de gateway aan op de Ducobox nadat je de plugins hebt geconfigureerd! Anders zal de gateway de seriële input van de Ducobox als commando's verwerken.**
 
-### Seriële poort uitschakelen
+### Seriële poort inschakelen
 **LET OP: sinds 01-01-2020 dien je het vinkje wel in te schakelen! Sluit pas de gateway aan op de Ducobox nadat je de plugins hebt geconfigureerd!**
 Standaard reageert ESPeasy op commando’s die over de seriele poort worden verstuurd. Om te voorkomen dat ESPeasy gaat reageren op de informatie die de Ducobox verstuurt moeten we die functie uitschakelen.   
 * Ga naar het tabblad '**Tools**' en klik op '**Advanced**'. 
