@@ -30,10 +30,20 @@ Om de plugin te activeren volg je de volgende stappen:
 * Om de plugin te configureren vul je de volgende velden in:
    * **Name**: geef de taak een naam (geen spaties en speciale tekens)
    * **Enabled**: vink dit vak aan
-   * **Ducobox nodenumber**: het adres van je Ducobox (standaard 1)
+
+**Sensor**
+   * **GPIO → Status LED**: optioneel: pin waarop je seriële activiteit d.m.v. een led ziet (Blauwe led = GPIO-5 (D2), Groene led = GPIO-0 (D3) )selecteer een pin waarop je een led hebt aangesloten om seriele activiteit te zien (
+ 
+
    * **Log serial messages to syslog**: optioneel - als je dit aanvinkt kun je de seriële berichten van je Ducobox terugzien in de logs
-   * **Send to Controller**: niet aanvinken! De plugin zorgt er zelf voor dat de waardes naar Domoticz worden gestuurd.
-   * **Interval**: Het aantal seconden tussen het opvragen van de status aan de Ducobox.
+   * **Disable gateway serial to use gateway as usb-cable for network tool:	
+**: wanneer dit vakje is aangevinkt zal de gateway zich gedragen als een "Duco Network Tool-kabel". Als je de gateway aansluit kan je hem 
+
+
+
+
+
+
 
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/sergw_configureren_main.png" height="300"></td></tr></table>
 
