@@ -100,13 +100,13 @@ Vocht Ruimtesensor</strong></sub></td>
 - Uitlezen van een CO2 boxsensor: activeer P152 om de CO2 uit te lezen en activeer P153 om de temperatuur uit te lezen.
 - Uitlezen van een luchtvochtigheidsboxsensor: activeer P153 om de temperatuur en luchtvochtigheid uit te lezen.
 
-
-**Plugin 4: DUCO Serial GW - External CO2 Sensor (P154): ** <br/>Er zijn diverse bedieningsschakelaars die je aan de Ducobox kan koppelen. Sommige bedieningsschakelaars hebben ook een sensor aan boord. Dit zijn de 'CO₂ Ruimtesensor - Bedieningsschakelaar' en de 'Vocht Ruimtesensor - Bedieningsschakelaar'. Alle bedieningsschakelaars vind je hier. Met deze plugin kun je de CO2 en temperatuur uitlezen van een externe CO2 schakelaar. Door deze plugin meerdere keren te activeren kun je meerdere Bedieningsschakelaars uitlezen.
+<br/>
+**Plugin 4: DUCO Serial GW - External CO2 Sensor (P154):**<br/>Er zijn diverse bedieningsschakelaars die je aan de Ducobox kan koppelen. Sommige bedieningsschakelaars hebben ook een sensor aan boord. Dit zijn de 'CO₂ Ruimtesensor - Bedieningsschakelaar' en de 'Vocht Ruimtesensor - Bedieningsschakelaar'. Alle bedieningsschakelaars vind je hier. Met deze plugin kun je de CO2 en temperatuur uitlezen van een externe CO2 schakelaar. Door deze plugin meerdere keren te activeren kun je meerdere Bedieningsschakelaars uitlezen.
 
 De volgende bedieningsschakelaars worden ondersteunt:
 * [Vocht Ruimtesensor - Bedieningsschakelaar](https://www.duco.eu/nl-nl-producten/nl-nl-luchtafvoer/nl-nl-sturingscomponenten/nl-nl-bedieningsschakelaar/nl-nl-bedieningmetgentegreerdevochtsensor)
 
-**Plugin 5: DUCO Serial GW - External Humidity Sensor (P155): ** <br/>Met deze plugin kun je het vochtheidsgehalte en temperatuur uitlezen van een vochtruimtesensor bedieningsschakelaar. Door deze plugin meerdere keren te activeren kun je meerdere Bedieningsschakelaars uitlezen.
+**Plugin 5: DUCO Serial GW - External Humidity Sensor (P155):**<br/>Met deze plugin kun je het vochtheidsgehalte en temperatuur uitlezen van een vochtruimtesensor bedieningsschakelaar. Door deze plugin meerdere keren te activeren kun je meerdere Bedieningsschakelaars uitlezen.
 
 De volgende bedieningsschakelaars worden ondersteunt:
 * [Vocht Ruimtesensor - Bedieningsschakelaar](https://www.duco.eu/nl-nl-producten/nl-nl-luchtafvoer/nl-nl-sturingscomponenten/nl-nl-bedieningsschakelaar/nl-nl-bedieningmetgentegreerdevochtsensor)
