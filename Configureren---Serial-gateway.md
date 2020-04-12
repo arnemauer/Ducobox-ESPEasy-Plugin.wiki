@@ -73,11 +73,9 @@ Vocht Ruimtesensor</strong></sub></td>
 <td align="center"><sub><strong></strong></sub></td>
 <td align="center" valign="top"><sub>De CO2 boxsensor leest de CO2 PPM en de temperatuur uit. Geen luchtvochtigheid. De waarde voor de luchtvochtigheid blijft daarom op 0.</sub></td>
 
-<td align="center" valign="top"><sub><strong>Vocht Boxsensor</strong></sub></td>
-<td align="center" valign="top"><sub><strong>Bedieningsschakelaar <br/>
-CO₂ Ruimtesensor</strong></sub></td>
-<td align="center" valign="top"><sub><strong>Bedieningsschakelaar<br/>
-Vocht Ruimtesensor</strong></sub></td>
+<td align="center" valign="top"><sub><strong></strong></sub></td>
+<td align="center" valign="top"><sub>Activeer deze plugin twee keer om de verschillende waarden uit te lezen. Eenmaal voor voor CO2 PPM en eenmaal voor de temperatuur. </sub></td>
+<td align="center" valign="top"><sub></sub></td>
 </tr>
 
 
