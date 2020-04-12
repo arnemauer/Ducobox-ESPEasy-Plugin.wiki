@@ -73,6 +73,7 @@ Vocht Ruimtesensor</strong></sub></td>
 <td align="center"><sub>De CO2 boxsensor leest alleen de temperatuur uit. De waarde voor de luchtvochtigheid blijft daarom op 0.</sub></td>
 
 <td align="center"><sub><strong></strong></sub></td>
+<td align="center"><sub><strong></strong></sub></td>
 <td align="center"><sub><strong>Vocht Boxsensor</strong></sub></td>
 <td align="center"><sub><strong>Bedieningsschakelaar <br/>
 CO₂ Ruimtesensor</strong></sub></td>
