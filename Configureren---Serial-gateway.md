@@ -7,13 +7,13 @@ De serial gateway kent vijf verschillende plugins:
 
 <table>
 <tr>
-<td rowspan="2"><sub>Uit te lezen apparaat:</sub></td>
-<td colspan="2"><sub><strong>Ducobox</strong></sub></td>
-<td colspan="2"><sub><strong>CO2 Boxsensor</strong></sub></td>
-<td><sub><strong>Vocht Boxsensor</strong></sub></td>
-<td><sub><strong>Bedieningsschakelaar <br/>
+<td rowspan="2"><sub><strong>Uit te lezen apparaat:</strong></sub></td>
+<td colspan="2" align="center"><sub><strong>Ducobox</strong></sub></td>
+<td colspan="2" align="center"><sub><strong>CO2 Boxsensor</strong></sub></td>
+<td align="center"><sub><strong>Vocht Boxsensor</strong></sub></td>
+<td align="center"><sub><strong>Bedieningsschakelaar <br/>
 CO₂ Ruimtesensor</strong></sub></td>
-<td><sub><strong>Bedieningsschakelaar<br/>
+<td align="center"><sub><strong>Bedieningsschakelaar<br/>
 Vocht Ruimtesensor</strong></sub></td>
 </tr>
 <tr>
