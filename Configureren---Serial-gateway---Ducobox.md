@@ -10,7 +10,7 @@
 * Vul de volgende velden in:
   * **Serial Log Level**: selecteer "**none**" zodat je geen debug informatie via de seriële poort wordt gestuurd
   * **Web Log Level**: selecteer "**debug**" om logging via de webinterface van espeasy te zien
-  * **Enable Serial port**: zet dit vinkje AAN
+  * **Enable Serial port**: zet dit vinkje **AAN**
 
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/tools_advanced_serial_settings.jpg" height="300"></td></tr></table>
 
