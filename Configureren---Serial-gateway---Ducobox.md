@@ -35,11 +35,6 @@ Om de plugin te activeren volg je de volgende stappen:
    * **Send to Controller**: niet aanvinken! De plugin zorgt er zelf voor dat de waardes naar Domoticz worden gestuurd.
    * **Interval**: Het aantal seconden tussen het opvragen van de status aan de Ducobox.
 
-* Indien je domoticz gebruikt:
-   * **IDX Flow percentage**: vul bij ‘het IDX in van het apparaat wat je in Domoticz hebt aangemaakt
-   * **IDX Ducobox status**: vul bij het IDX in van het apparaat wat je in Domoticz hebt aangemaakt
-
-
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/sergw_configureren_main.png" height="300"></td></tr></table>
 
 Klik op ‘**Submit**’ om de gegevens op te slaan.
