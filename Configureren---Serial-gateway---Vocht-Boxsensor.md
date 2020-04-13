@@ -17,7 +17,7 @@ Om de plugin te activeren volg je de volgende stappen:
 * Om de plugin te configureren vul je de volgende velden in:
    * **Name**: geef de taak een naam (geen spaties en speciale tekens)
    * **Enabled**: vink dit vak aan om de plugin te activeren
-   * **Sensor type**: selecteer "**CO2 Sensor (Temperature)**"
+   * **Sensor type**: selecteer "**Humidity Sensor (Temperature & Humidity)**"
    * **Log serial messages to syslog**: optioneel - als je dit aanvinkt kun je de seriële berichten van je Ducobox terugzien in de logs
 
 <br />
