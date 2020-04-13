@@ -1,4 +1,4 @@
-De CO2 ruimtesensor/bedieningsschakelaar leest de CO2 PPM en de temperatuur uit. Om de CO2 PPM uit te lezen activeer je **tweemaal **de "External CO2 Sensor (CO2 & Temperature)"-plugin. Eenmaal voor het uitlezen van de CO2 waarde en eenmaal voor het uitlezen van de temperatuur.
+De CO2 ruimtesensor/bedieningsschakelaar leest de CO2 PPM en de temperatuur uit. Om de CO2 PPM uit te lezen activeer je **tweemaal** de "External CO2 Sensor (CO2 & Temperature)"-plugin. Eenmaal voor het uitlezen van de CO2 waarde en eenmaal voor het uitlezen van de temperatuur.
 
 # Configureren van External CO2 Sensor (P154) voor het uitlezen van CO2 PPM 
 
