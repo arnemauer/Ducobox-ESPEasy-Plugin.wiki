@@ -18,13 +18,7 @@ Om de plugin te activeren volg je de volgende stappen:
 * Om de plugin te configureren vul je de volgende velden in:
    * **Name**: geef de taak een naam (geen spaties en speciale tekens)
    * **Enabled**: vink dit vak aan
-
-* **Sensor**
-   * **GPIO → Status LED**: optioneel: pin waarop je seriële activiteit d.m.v. een led ziet (Blauwe led = GPIO-5 (D2), Groene led = GPIO-0 (D3) )
-
-   * **Output Value Type:**: Selecteer hier de waarde die je uit wilt lezen. Er moet altijd één plugin zijn waarbij "**Ventilationmode (main plugin)**" is geselecteerd.
    * **Log serial messages to syslog**: optioneel - als je dit aanvinkt kun je de seriële berichten van je Ducobox terugzien in de logs
-   * **Disable gateway serial to use gateway as usb-cable for network tool:** wanneer dit vakje is aangevinkt zal de gateway alle seriële plugins tijdelijk uitschakelen en zich gedragen als een "Duco Network Tool-kabel". Nadat je het vinkje aan hebt gezet plug je de gateway in een laptop/pc en start je het programma "Duco Network Tool". [Klik hier voor meer informatie.](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/DUCO-Network-tool)
 
 <br />
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/boxsensor_co2_PPM_tasksettings.png" width="550"></td></tr></table>
@@ -47,7 +41,7 @@ Om de plugin te activeren volg je de volgende stappen:
 * Klik op ‘**Add**’ bij een van de taken die leeg zijn
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/add_task.jpg" width="550"></td></tr></table>
 
-* Selecteer in de dropdown lijst ‘**	DUCO Serial GW - Box Sensor - CO2 (temp) & humidity sensor (temp & hum)**’
+* Selecteer in de dropdown lijst ‘**DUCO Serial GW - Box Sensor - CO2 (temp) & humidity sensor (temp & hum)**’
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/add_task_select_plugin.jpg" width="550"></td></tr></table>
 
 
@@ -55,13 +49,7 @@ Om de plugin te activeren volg je de volgende stappen:
 * Om de plugin te configureren vul je de volgende velden in:
    * **Name**: geef de taak een naam (geen spaties en speciale tekens)
    * **Enabled**: vink dit vak aan
-
-* **Sensor**
-   * **GPIO → Status LED**: optioneel: pin waarop je seriële activiteit d.m.v. een led ziet (Blauwe led = GPIO-5 (D2), Groene led = GPIO-0 (D3) )
-
-   * **Output Value Type:**: Selecteer hier de waarde die je uit wilt lezen. Er moet altijd één plugin zijn waarbij "**Ventilationmode (main plugin)**" is geselecteerd.
    * **Log serial messages to syslog**: optioneel - als je dit aanvinkt kun je de seriële berichten van je Ducobox terugzien in de logs
-   * **Disable gateway serial to use gateway as usb-cable for network tool:** wanneer dit vakje is aangevinkt zal de gateway alle seriële plugins tijdelijk uitschakelen en zich gedragen als een "Duco Network Tool-kabel". Nadat je het vinkje aan hebt gezet plug je de gateway in een laptop/pc en start je het programma "Duco Network Tool". [Klik hier voor meer informatie.](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/DUCO-Network-tool)
 
 <br />
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/boxsensor_co2_temp_tasksettings.png" width="550"></td></tr></table>
