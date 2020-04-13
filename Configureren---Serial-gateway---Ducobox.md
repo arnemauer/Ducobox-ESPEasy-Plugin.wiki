@@ -19,7 +19,7 @@
 Om de plugin te activeren volg je de volgende stappen:
 
 * Ga naar het tabblad ‘**devices**’
-* Klik op ‘**Edit**’ bij een van de taken die leeg zijn
+* Klik op ‘**Add**’ bij een van de taken die leeg zijn
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/add_task.jpg" width="550"></td></tr></table>
 
 * Selecteer in de dropdown lijst ‘**DUCO Serial Gateway**’
@@ -32,7 +32,9 @@ Om de plugin te activeren volg je de volgende stappen:
    * **Enabled**: vink dit vak aan
 
 * **Sensor**
-   * **GPIO → Status LED**: optioneel: pin waarop je seriële activiteit d.m.v. een led ziet (Blauwe led = GPIO-5 (D2), Groene led = GPIO-0 (D3) )selecteer een pin waarop je een led hebt aangesloten om seriele activiteit te zien (
+   * **GPIO → Status LED**: optioneel: pin waarop je seriële activiteit d.m.v. een led ziet (Blauwe led = GPIO-5 (D2), Groene led = GPIO-0 (D3) )
+
+   * **Output Value Type:**: Selecteer hier de waarde die je uit wilt lezen. Er moet altijd één plugin zijn waarbij "**Ventilationmode (main plugin)**" is geselecteerd.
    * **Log serial messages to syslog**: optioneel - als je dit aanvinkt kun je de seriële berichten van je Ducobox terugzien in de logs
    * **Disable gateway serial to use gateway as usb-cable for network tool:** wanneer dit vakje is aangevinkt zal de gateway alle seriële plugins tijdelijk uitschakelen en zich gedragen als een "Duco Network Tool-kabel". Nadat je het vinkje aan hebt gezet plug je de gateway in een laptop/pc en start je het programma "Duco Network Tool". [Klik hier voor meer informatie.](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/DUCO-Network-tool)
 
@@ -49,4 +51,15 @@ Wanneer je de 'devices' pagina opnieuw opent zie je de ventilatiestand onder het
 
 
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/sergw_configureren_ducobox_done.png" width="550"></td></tr></table>
+
+## Meerdere waardes uitlezen
+De serial plugin kan vier waarden uitlezen:
+* Ventilationmode
+* Ventilation Percentage
+* Current fan value
+* Countdown
+
+Er moet altijd één plugin zijn waarbij "**Ventilationmode (main plugin)**" is geselecteerd. Die plugin zal de waarden uitlezen van de Ducobox. Om de andere waardes uit te lezen voeg je meerdere keren zoals bij de stap "Plugin activeren" in deze handleiding. 
+
+
 
