@@ -28,7 +28,7 @@ Om de plugin te activeren volg je de volgende stappen:
 <br />
 
 Binnen ongeveer 60 seconden zal de plugin de informatie opvragen bij de Ducobox. <br />
-Wanneer je de 'devices' pagina opnieuw opent zie je de ventilatiestand onder het tabblad "**devices**". <br />
+Wanneer je de 'devices' pagina opnieuw opent zie je de CO2 PPM onder het tabblad "**devices**". <br />
 
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/BEDIENINGSSCHAKELAAR_CO2_devicepage.png" width="550"></td></tr></table>
 
@@ -61,6 +61,6 @@ Om de plugin te activeren volg je de volgende stappen:
 <br />
 
 Binnen ongeveer 60 seconden zal de plugin de informatie opvragen bij de Ducobox. <br />
-Wanneer je de 'devices' pagina opnieuw opent zie je de ventilatiestand onder het tabblad "**devices**". <br />
+Wanneer je de 'devices' pagina opnieuw opent zie je de temperatuur van de CO2 bedieningsschakelaar onder het tabblad "**devices**". <br />
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/BEDIENINGSSCHAKELAAR_CO2_devicepage.png" width="550"></td></tr></table>
 
