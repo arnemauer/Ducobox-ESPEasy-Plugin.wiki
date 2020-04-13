@@ -82,7 +82,7 @@ Om de plugin te activeren volg je de volgende stappen:
    * **Log serial messages to syslog**: optioneel - als je dit aanvinkt kun je de seriële berichten van je Ducobox terugzien in de logs
 
 <br />
-<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/SERGW_fanspeed_task_settings" width="550"></td></tr></table>
+<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/SERGW_fanspeed_task_settings.png" width="550"></td></tr></table>
  <br />
 
 * Klik op ‘**Submit**’ om de gegevens op te slaan.
