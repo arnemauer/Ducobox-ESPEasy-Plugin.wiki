@@ -9,7 +9,7 @@ Om de plugin te activeren volg je de volgende stappen:
 * Klik op ‘**Add**’ bij een van de taken die leeg zijn
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/add_task.jpg" width="550"></td></tr></table>
 
-* Selecteer in de dropdown lijst ‘**External CO2 Sensor (CO2 & Temperature)**’
+* Selecteer in de dropdown lijst ‘**DUCO Serial GW - External CO2 Sensor (CO2 & Temperature)**’
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/add_task_select_plugin.jpg" width="550"></td></tr></table>
 
 
