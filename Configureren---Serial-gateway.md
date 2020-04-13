@@ -26,6 +26,18 @@ Vocht Ruimtesensor</strong></sub></td>
 <td valign="middle" align="center"><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/bedieningsschakelaar.png" width="100"/></td>
 </tr>
 
+
+
+<tr>
+<td><sub><strong>Configuratie:</strong></sub></td>
+<td align="center" valign="top" colspan="2"><a href="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Serial-gateway---Ducobox" rel="nofollow"><strong><sub>Klik hier voor de configuratiehandleiding voor het uitlezen van de Ducobox</sub></strong></a></td>"
+<td align="center" valign="top" colspan="2"><a href="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Serial-gateway---CO2-Boxsensor" rel="nofollow"><strong><sub>Klik hier voor de configuratiehandleiding voor het uitlezen van de CO2 Boxsensor</sub></strong></a></td>"
+<td align="center" valign="top"><a href="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Serial-gateway---Vocht-Boxsensor" rel="nofollow"><strong><sub>Klik hier voor de configuratiehandleiding voor het uitlezen van de Vocht-Boxsensor</sub></strong></a></td>
+<td align="center" valign="top"><a href="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---CO2-Ruimtesensor" rel="nofollow"><strong><sub>Klik hier voor de configuratiehandleiding voor het uitlezen van de CO2 bedieningsschakelaar</sub></strong></a></td>
+<td align="center" valign="top"><a href="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Vocht-Ruimtesensor" rel="nofollow"><strong><sub>Klik hier voor de configuratiehandleiding voor het uitlezen van de Vocht-bedieningsschakelaar</sub></strong></a></td>
+</tr>
+
+
 <tr>
 <td><sub><strong>Plugin naam</strong></sub></td>
 <td><sub>Serial Gateway</sub></td>
@@ -80,22 +92,11 @@ Vocht Ruimtesensor</strong></sub></td>
 <td align="center" valign="top"><sub></sub></td>
 </tr>
 
-<tr>
-<td><sub><strong>Configuratie:</strong></sub></td>
-<td align="center" valign="top" colspan="2"><a href="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Serial-gateway---Ducobox" rel="nofollow"><strong><sub>Klik hier voor de configuratiehandleiding voor het uitlezen van de Ducobox</sub></strong></a></td>"
-
-<td align="center" valign="top" colspan="2"><a href="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Serial-gateway---CO2-Boxsensor" rel="nofollow"><strong><sub>Klik hier voor de configuratiehandleiding voor het uitlezen van de CO2 Boxsensor</sub></strong></a></td>"
-
-
-<td align="center" valign="top"><a href="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Serial-gateway---Vocht-Boxsensor" rel="nofollow"><strong><sub>Klik hier voor de configuratiehandleiding voor het uitlezen van de Vocht-Boxsensor</sub></strong></a></td>
-<td align="center" valign="top"><a href="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---CO2-Ruimtesensor" rel="nofollow"><strong><sub>Klik hier voor de configuratiehandleiding voor het uitlezen van de CO2 bedieningsschakelaar</sub></strong></a></td>
-<td align="center" valign="top"><a href="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Vocht-Ruimtesensor" rel="nofollow"><strong><sub>Klik hier voor de configuratiehandleiding voor het uitlezen van de Vocht-bedieningsschakelaar</sub></strong></a></td>
-
-</tr>
 
 
 </table>
 
+<br /><br /><br />
 
 # Soorten plugins
 **Plugin 1: DUCO Serial Gateway (P151)**: <br/>Deze plugin leest data over de ducobox zelf uit. Je kan hiermee de flow oftewel de snelheid van de ventilator (0 - 100%) uitlezen en de ventilatiestand (auto,laag,midden,hoog). De volgende ducoboxen worden ondersteunt:
