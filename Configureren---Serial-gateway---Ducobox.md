@@ -90,7 +90,7 @@ Om de plugin te activeren volg je de volgende stappen:
 
 Binnen ongeveer 60 seconden zal de plugin de informatie opvragen bij de Ducobox. <br />
 Wanneer je de 'devices' pagina opnieuw opent zie je de ventilatiestand onder het tabblad "**devices**". <br />
-'Ventilationmode' is de huidige ventilatiestand (0=auto,1=low,2=middle,3=high).
+'Fanspeed' is de RPM van de ventilator.
 
 
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/SERGW_fanspeed_devicepage.png" width="550"></td></tr></table>
