@@ -31,23 +31,21 @@ Om de plugin te activeren volg je de volgende stappen:
    * **Name**: geef de taak een naam (geen spaties en speciale tekens)
    * **Enabled**: vink dit vak aan
 
-**Sensor**
+* **Sensor**
    * **GPIO → Status LED**: optioneel: pin waarop je seriële activiteit d.m.v. een led ziet (Blauwe led = GPIO-5 (D2), Groene led = GPIO-0 (D3) )selecteer een pin waarop je een led hebt aangesloten om seriele activiteit te zien (
- 
-
    * **Log serial messages to syslog**: optioneel - als je dit aanvinkt kun je de seriële berichten van je Ducobox terugzien in de logs
-   * **Disable gateway serial to use gateway as usb-cable for network tool:** wanneer dit vakje is aangevinkt zal de gateway zich gedragen als een "Duco Network Tool-kabel". Als je de gateway aansluit kan je hem 
+   * **Disable gateway serial to use gateway as usb-cable for network tool:** wanneer dit vakje is aangevinkt zal de gateway alle seriële plugins tijdelijk uitschakelen en zich gedragen als een "Duco Network Tool-kabel". Nadat je het vinkje aan hebt gezet plug je de gateway in een laptop/pc en start je het programma "Duco Network Tool". [Klik hier voor meer informatie.](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/DUCO-Network-tool)
 
 <br />
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/sergw_configureren_main.png" height="300"></td></tr></table>
  <br />
-Klik op ‘**Submit**’ om de gegevens op te slaan.
-Op het tabblad 'devices' zie je nu de plugin staan:
 
-<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/serial_gw_configuration_finished.jpg" height="300"></td></tr></table>
+* Klik op ‘**Submit**’ om de gegevens op te slaan.
+<br />
 
-Binnen ongeveer 60 seconden zal de plugin de informatie opvragen bij de Ducobox. <br />Wanneer je de 'devices' pagina opnieuw opent zie je de ventilatiestand onder het tabblad "**devices**".
-* 'Ventilationmode' is de huidige ventilatiestand (0=auto,1=low,2=middle,3=high).
+Binnen ongeveer 60 seconden zal de plugin de informatie opvragen bij de Ducobox. <br />
+Wanneer je de 'devices' pagina opnieuw opent zie je de ventilatiestand onder het tabblad "**devices**". <br />
+'Ventilationmode' is de huidige ventilatiestand (0=auto,1=low,2=middle,3=high).
 
 
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/serial_gw_configuration_finished2.jpg" height="300"></td></tr></table>
