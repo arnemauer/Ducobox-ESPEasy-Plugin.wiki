@@ -12,7 +12,7 @@
   * **Web Log Level**: selecteer "**debug**" om logging via de webinterface van espeasy te zien
   * **Enable Serial port**: zet dit vinkje **AAN**
 
-<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/sergw_serial_and_log_setting.png" height="300"></td></tr></table>
+<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/sergw_serial_and_log_setting.png" width="550"></td></tr></table>
 
 
 ## Plugin activeren
@@ -20,10 +20,10 @@ Om de plugin te activeren volg je de volgende stappen:
 
 * Ga naar het tabblad ‘**devices**’
 * Klik op ‘**Edit**’ bij een van de taken die leeg zijn
-<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/add_task.jpg" height="300"></td></tr></table>
+<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/add_task.jpg" width="550"></td></tr></table>
 
 * Selecteer in de dropdown lijst ‘**DUCO Serial Gateway**’
-<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/add_task_select_plugin.jpg" height="200"></td></tr></table>
+<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/add_task_select_plugin.jpg" width="550"></td></tr></table>
 
 
 ## Plugin configureren
@@ -37,7 +37,7 @@ Om de plugin te activeren volg je de volgende stappen:
    * **Disable gateway serial to use gateway as usb-cable for network tool:** wanneer dit vakje is aangevinkt zal de gateway alle seriële plugins tijdelijk uitschakelen en zich gedragen als een "Duco Network Tool-kabel". Nadat je het vinkje aan hebt gezet plug je de gateway in een laptop/pc en start je het programma "Duco Network Tool". [Klik hier voor meer informatie.](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/DUCO-Network-tool)
 
 <br />
-<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/sergw_configureren_main.png" width="600"></td></tr></table>
+<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/sergw_configureren_main.png" width="550"></td></tr></table>
  <br />
 
 * Klik op ‘**Submit**’ om de gegevens op te slaan.
@@ -48,5 +48,5 @@ Wanneer je de 'devices' pagina opnieuw opent zie je de ventilatiestand onder het
 'Ventilationmode' is de huidige ventilatiestand (0=auto,1=low,2=middle,3=high).
 
 
-<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/sergw_configureren_ducobox_done.png" width="600"></td></tr></table>
+<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/sergw_configureren_ducobox_done.png" width="550"></td></tr></table>
 
