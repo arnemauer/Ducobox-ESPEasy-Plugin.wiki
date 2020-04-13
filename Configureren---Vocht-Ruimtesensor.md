@@ -17,7 +17,7 @@ Om de plugin te activeren volg je de volgende stappen:
 * Om de plugin te configureren vul je de volgende velden in:
    * **Name**: geef de taak een naam (geen spaties en speciale tekens)
    * **Enabled**: vink dit vak aan om de plugin te activeren
-   * **Sensor type**: selecteer "**CO2 Sensor (CO2 PPM)**"
+   * **Sensor Node address**: vul hier het adres van je bedieningsschakelaar in. Je kan deze achterhalen in de Duco Network tool. Een alternatief is om door Trial-and-error vanaf adres 2 te kijken of er een geldige temperatuur en vochtigheidswaarde binnenkomt (Ducobox is adres 1). 
    * **Log serial messages to syslog**: optioneel - als je dit aanvinkt kun je de seriële berichten van je Ducobox terugzien in de logs
 
 <br />
@@ -28,7 +28,7 @@ Om de plugin te activeren volg je de volgende stappen:
 <br />
 
 Binnen ongeveer 60 seconden zal de plugin de informatie opvragen bij de Ducobox. <br />
-Wanneer je de 'devices' pagina opnieuw opent zie je de CO2 PPM onder het tabblad "**devices**". <br />
+Wanneer je de 'devices' pagina opnieuw opent zie je de temperatuur en vochtigheidspercentage onder het tabblad "**devices**". <br />
 
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/BEDIENINGSSCHAKELAAR_CO2_devicepage.png" width="550"></td></tr></table>
 
