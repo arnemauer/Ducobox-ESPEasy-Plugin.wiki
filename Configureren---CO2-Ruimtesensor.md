@@ -18,6 +18,7 @@ Om de plugin te activeren volg je de volgende stappen:
    * **Name**: geef de taak een naam (geen spaties en speciale tekens)
    * **Enabled**: vink dit vak aan om de plugin te activeren
    * **Sensor type**: selecteer "**CO2 Sensor (CO2 PPM)**"
+   * **Sensor Node address**: vul hier het adres van je bedieningsschakelaar in. Je kan deze achterhalen in de Duco Network tool. Een alternatief is om door Trial-and-error vanaf adres 2 te kijken of er een geldige CO2 waarde binnenkomt (Ducobox is adres 1). 
    * **Log serial messages to syslog**: optioneel - als je dit aanvinkt kun je de seriële berichten van je Ducobox terugzien in de logs
 
 <br />
@@ -51,6 +52,7 @@ Om de plugin te activeren volg je de volgende stappen:
    * **Name**: geef de taak een naam (geen spaties en speciale tekens)
    * **Enabled**: vink dit vak aan om de plugin te activeren
    * **Sensor type**: selecteer "**CO2 Sensor (Temperature)**"
+   * **Sensor Node address**: vul hier het adres van je bedieningsschakelaar in. Je kan deze achterhalen in de Duco Network tool. Een alternatief is om door Trial-and-error vanaf adres 2 te kijken of er een geldige temperatuur waarde binnenkomt (Ducobox is adres 1). 
    * **Log serial messages to syslog**: optioneel - als je dit aanvinkt kun je de seriële berichten van je Ducobox terugzien in de logs
 
 <br />
