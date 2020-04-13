@@ -1,4 +1,4 @@
-De vocht ruimtesensor/bedieningsschakelaar leest de vochtigheid en de temperatuur uit. Om deze waarden uit te lezen activeer je de "External Humidity sensor"-plugin. Eenmaal voor het uitlezen van de CO2 waarde en eenmaal voor het uitlezen van de temperatuur.
+De vocht ruimtesensor/bedieningsschakelaar leest de vochtigheid en de temperatuur uit. <br />Om deze waarden uit te lezen activeer je de "External Humidity sensor"-plugin. 
 
 # Configureren van External Humidity Sensor (P156) 
 
@@ -9,7 +9,7 @@ Om de plugin te activeren volg je de volgende stappen:
 * Klik op ‘**Add**’ bij een van de taken die leeg zijn
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/add_task.jpg" width="550"></td></tr></table>
 
-* Selecteer in de dropdown lijst ‘**External CO2 Sensor (CO2 & Temperature)**’
+* Selecteer in de dropdown lijst ‘**External Humidity Sensor**’
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/add_task_select_plugin.jpg" width="550"></td></tr></table>
 
 
