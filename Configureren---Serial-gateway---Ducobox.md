@@ -50,7 +50,7 @@ Wanneer je de 'devices' pagina opnieuw opent zie je de ventilatiestand onder het
 'Ventilationmode' is de huidige ventilatiestand (0=auto,1=low,2=middle,3=high).
 
 
-<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/sergw_configureren_ducobox_done.png" width="550"></td></tr></table>
+<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/sergw_configureren_eerste_taak.png" width="550"></td></tr></table>
 
 ## Meerdere waardes uitlezen
 De serial plugin kan vier waarden uitlezen:
@@ -61,5 +61,8 @@ De serial plugin kan vier waarden uitlezen:
 
 Er moet altijd één plugin zijn waarbij "**Ventilationmode (main plugin)**" is geselecteerd. Die plugin zal de waarden uitlezen van de Ducobox. Om de andere waardes uit te lezen voeg je meerdere keren zoals bij de stap "Plugin activeren" in deze handleiding. 
 
+
+
+<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/sergw_configureren_vier_plugins.png" width="550"></td></tr></table>
 
 
