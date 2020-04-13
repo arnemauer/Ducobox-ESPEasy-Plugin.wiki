@@ -82,9 +82,9 @@ Vocht Ruimtesensor</strong></sub></td>
 
 <tr>
 <td><sub><strong>Configuratie:</strong></sub></td>
-<td align="center" valign="top" colspan="2"><a href="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Serial-gateway---Ducobox" rel="nofollow"><sub>Klik hier voor de configuratiehandleiding</sub</a></td>"
+<td align="center" valign="top" colspan="2"><a href="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Serial-gateway---Ducobox" rel="nofollow"><strong><sub>Klik hier voor de configuratiehandleiding</sub></strong></a></td>"
 
-<td align="center" valign="top" colspan="2"><a href="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Serial-gateway---CO2-Boxsensor" rel="nofollow"><sub>Klik hier voor de configuratiehandleiding</sub</a></td>"
+<td align="center" valign="top" colspan="2"><a href="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Serial-gateway---CO2-Boxsensor" rel="nofollow"><strong><sub>Klik hier voor de configuratiehandleiding</sub></strong></a></td>"
 
 
 <td align="center" valign="top"><a href="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Serial-gateway---Vocht-Boxsensor" rel="nofollow"><strong><sub>Klik hier voor de configuratiehandleiding</sub></strong></a></td>
