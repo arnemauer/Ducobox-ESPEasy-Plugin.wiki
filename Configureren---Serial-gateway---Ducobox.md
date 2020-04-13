@@ -59,9 +59,7 @@ De serial plugin kan vier waarden uitlezen:
 * Current fan value
 * Countdown
 
-Er moet altijd één plugin zijn waarbij "**Ventilationmode (main plugin)**" is geselecteerd. Die plugin zal de waarden uitlezen van de Ducobox. Om de andere waardes uit te lezen voeg je meerdere keren zoals bij de stap "Plugin activeren" in deze handleiding. 
-
-
+Er moet altijd één plugin zijn waarbij "**Ventilationmode (main plugin)**" is geselecteerd. Die plugin zal de waarden uitlezen van de Ducobox. Om de andere waardes uit te lezen voeg je de plugin meerdere keren zoals bij de stap "Plugin activeren" in deze handleiding. 
 
 <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/sergw_configureren_vier_plugins.png" width="550"></td></tr></table>
 
