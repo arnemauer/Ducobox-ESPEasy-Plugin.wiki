@@ -21,7 +21,7 @@ Om de plugin te activeren volg je de volgende stappen:
    * **Log serial messages to syslog**: optioneel - als je dit aanvinkt kun je de seriële berichten van je Ducobox terugzien in de logs
 
 <br />
-<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/external_co2_PPM_tasksettings.png" width="550"></td></tr></table>
+<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/BEDIENINGSSCHAKELAAR_CO2_CO2_tasksettings.png" width="550"></td></tr></table>
  <br />
 
 * Klik op ‘**Submit**’ om de gegevens op te slaan.
@@ -30,7 +30,7 @@ Om de plugin te activeren volg je de volgende stappen:
 Binnen ongeveer 60 seconden zal de plugin de informatie opvragen bij de Ducobox. <br />
 Wanneer je de 'devices' pagina opnieuw opent zie je de ventilatiestand onder het tabblad "**devices**". <br />
 
-<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/external_co2_PPM_devicepage.png" width="550"></td></tr></table>
+<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/BEDIENINGSSCHAKELAAR_CO2_devicepage.png" width="550"></td></tr></table>
 
 <br /><br />
 # Configureren van External CO2 Sensor (P154) voor het uitlezen van temperatuur
@@ -54,7 +54,7 @@ Om de plugin te activeren volg je de volgende stappen:
    * **Log serial messages to syslog**: optioneel - als je dit aanvinkt kun je de seriële berichten van je Ducobox terugzien in de logs
 
 <br />
-<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/boxsensor_co2_temp_tasksettings.png" width="550"></td></tr></table>
+<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/BEDIENINGSSCHAKELAAR_CO2_TEMP_tasksettings.png" width="550"></td></tr></table>
  <br />
 
 * Klik op ‘**Submit**’ om de gegevens op te slaan.
@@ -62,13 +62,5 @@ Om de plugin te activeren volg je de volgende stappen:
 
 Binnen ongeveer 60 seconden zal de plugin de informatie opvragen bij de Ducobox. <br />
 Wanneer je de 'devices' pagina opnieuw opent zie je de ventilatiestand onder het tabblad "**devices**". <br />
-<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/boxsensor_co2_temp_devicepage.png" width="550"></td></tr></table>
-
-
-
-
-
-
-
-
+<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/BEDIENINGSSCHAKELAAR_CO2_devicepage.png" width="550"></td></tr></table>
 
