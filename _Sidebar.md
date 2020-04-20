@@ -7,3 +7,8 @@
     * [RF gateway](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---RF-gateway)
     * [Serial gateway](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Serial-gateway)
   * [Duco Network Tool](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/DUCO-Network-tool)
+  * Integreren in andere systemen
+    * [Domoticz](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Domoticz)
+    * [Home Assistant](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Home-Assistant)
+
+
