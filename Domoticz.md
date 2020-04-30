@@ -1,10 +1,10 @@
 
-## Create hardware in Domoticz
-### **1. Create dummy hardware**
+## Hardware aanmaken in Domoticz
+### **1. Dummy hardware aanmaken**
 * If you already have a dummy device, skip this step and go to step 2.
 * Go to Setup -> Hardware 
 * Fill in: \
-**Name**: anything, e.g. "DUMMYHARDWARE" (this name is only used internally)\
+**Name**: anything, e.g. "Virtual" (this name is only used internally)\
 **Type**: "Dummy (does nothing, use for virtual switches only)"
 * Click on 'Add' 
 
