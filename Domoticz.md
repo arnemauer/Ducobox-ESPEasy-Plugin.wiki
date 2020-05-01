@@ -89,6 +89,7 @@ endon
 ```
 
 * Pas **XXX.XXX.XXX.XXX** aan naar het ip-adres van jou Domoticz installatie. Indien je een andere poort gebruikt vervang je 80 door de poort waarop jou Domoticz installatie bereikbaar is.
-* Pas **YYY** aan naar het IDX van je schakelaar **'Ventilatie'** uit stap **3. Configureren van de schakelaar**
+* Pas **YYY** aan naar het IDX van je schakelaar **'Ventilatie'** uit stap _3. Configureren van de schakelaar_
+* Klik op **'Submit'**
 
 
