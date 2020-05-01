@@ -18,13 +18,27 @@
  
 ### **3. Configureren van de schakelaar**
 * Ga naar het tabblad **"Switches"** en zoek de schakelaar **"Ventilatie"**.
-* Klik op** "Edit"**
+* Klik op **"Edit"**
 * Fill in: \
 **Switch Type**: "Selector"\
 **Switch Icon**: "Fan"\
 **Protected**: "Off"\
 **Hide Off level**: "On"\
-**Selector Levels**:
+**Selector Levels**: voeg opeenvolgend de volgende waarden toe in **"Level name:"** en klik op **"Add"**\
+_Level 0_  => OFF (NA)\
+_Level 10_ => AUTO\
+_Level 20_ => LOW\
+_Level 30_ => MIDDLE\ 
+_Level 40_ => HIGH\
+_Level 50_ => NOTHOME\
+ \
+**Selector actions:** Voeg de onderstaande url's toe bij het juiste level. Past xxx.xxx.xxx.xxx aan naar het ip-adres van jou gateway.\
+_Level 10_ => http://xxx.xxx.xxx.xxx/tools?cmd=VENTMODE,AUTO \
+_Level 20_ => http://xxx.xxx.xxx.xxx/tools?cmd=VENTMODE,LOW \
+_Level 30_ => http://xxx.xxx.xxx.xxx/tools?cmd=VENTMODE,MIDDLE \
+_Level 40_ => http://xxx.xxx.xxx.xxx/tools?cmd=VENTMODE,HIGH \
+_Level 50_ => http://xxx.xxx.xxx.xxx/tools?cmd=VENTMODE,NOTHOME \
 
 
-<img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/domoticz-selector-level.jpg" width="500">
+
+<img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/domoticz_switches_ventilation_configuration.png" width="500">
