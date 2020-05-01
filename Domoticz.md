@@ -47,7 +47,7 @@ _Level 30_ => MIDDLE\
 _Level 40_ => HIGH\
 _Level 50_ => NOTHOME\
  \
-**Selector actions:** Voeg de onderstaande url's toe bij het juiste level. Past xxx.xxx.xxx.xxx aan naar het ip-adres van jou gateway.\
+**Selector actions:** Voeg de onderstaande url's toe bij het juiste level. Pas xxx.xxx.xxx.xxx aan naar het ip-adres van jou gateway.\
 _Level 10_ => http://xxx.xxx.xxx.xxx/tools?cmd=VENTMODE,AUTO \
 _Level 20_ => http://xxx.xxx.xxx.xxx/tools?cmd=VENTMODE,LOW \
 _Level 30_ => http://xxx.xxx.xxx.xxx/tools?cmd=VENTMODE,MIDDLE \
@@ -56,7 +56,7 @@ _Level 50_ => http://xxx.xxx.xxx.xxx/tools?cmd=VENTMODE,NOTHOME
 
 <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/domoticz_switches_ventilation_configuration.png" width="500">
 
-### **4. Configureren van rules in de gateway**
+### **4. Activeren van rules in de gateway**
 * Open de gateway webpagina in je browser
 * Ga naar het tabblad **'Tools'** en klik op **'Advanced'**
 * Vink "Rules" aan
@@ -64,5 +64,30 @@ _Level 50_ => http://xxx.xxx.xxx.xxx/tools?cmd=VENTMODE,NOTHOME
 <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/domoticz_gateway_rules_settings.png" width="600">
 
 * Klik op **'Submit'**
+
+### **5. Configureren van rules in de gateway**
+* Ga naar het tabblad **'Rules'** 
+* Kopieer de volgende rules naar het tekstvak:
+
+```on rf#Ventilationmode do
+  if [rf#Ventilationmode]=0
+    SendToHTTP XXX.XXX.XXX.XXX,80,/json.htm?type=command&param=udevice&idx=YYY&nvalue=0&svalue=10
+endif
+  if [rf#Ventilationmode]=1
+    SendToHTTP XXX.XXX.XXX.XXX,80,/json.htm?type=command&param=udevice&idx=YYY&nvalue=0&svalue=20
+endif
+  if [rf#Ventilationmode]=2
+    SendToHTTP XXX.XXX.XXX.XXX,80,/json.htm?type=command&param=udevice&idx=YYY&nvalue=0&svalue=30
+endif
+  if [rf#Ventilationmode]=3
+    `SendToHTTP XXX.XXX.XXX.XXX,80,/json.htm?type=command&param=udevice&idx=YYY&nvalue=0&svalue=40
+endif
+  if [rf#Ventilationmode]=4
+    SendToHTTP XXX.XXX.XXX.XXX,80,/json.htm?type=command&param=udevice&idx=YYY&nvalue=0&svalue=50
+endif
+endon```
+
+* Pas **XXX.XXX.XXX.XXX** aan naar het ip-adres van jou Domoticz installatie. Indien je een andere poort gebruikt vervang je 80 door de poort waarop jou Domoticz installatie bereikbaar is.
+* Pas **YYY** aan naar het IDX van je schakelaar **'Ventilatie'** uit stap **3. Configureren van de schakelaar**
 
 
