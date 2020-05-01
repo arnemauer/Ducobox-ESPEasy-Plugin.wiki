@@ -85,7 +85,8 @@ endif
   if [rf#Ventilationmode]=4
     SendToHTTP XXX.XXX.XXX.XXX,80,/json.htm?type=command&param=udevice&idx=YYY&nvalue=0&svalue=50
 endif
-endon```
+endon
+```
 
 * Pas **XXX.XXX.XXX.XXX** aan naar het ip-adres van jou Domoticz installatie. Indien je een andere poort gebruikt vervang je 80 door de poort waarop jou Domoticz installatie bereikbaar is.
 * Pas **YYY** aan naar het IDX van je schakelaar **'Ventilatie'** uit stap **3. Configureren van de schakelaar**
