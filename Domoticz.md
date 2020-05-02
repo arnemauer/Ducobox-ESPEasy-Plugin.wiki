@@ -1,7 +1,10 @@
+Nadat je een Domoticz controller hebt toegevoegd kun je op de configuratiepagina van iedere plugin een IDX opgeven. De waarden van de plugin worden vervolgens automatisch naar Domoticz verstuurt. Voor het aansturen van ventilatie via de RF-plugin is er een workaround nodig. Op het moment dat je de ventilatiestand in Domoticz wijzigt zal Domoticz dit commando doorgeven aan de gateway. De gateway zal het commando verwerken en stuurt de nieuwe ventilatiestand terug naar Domoticz. Domoticz zal dit echter weer als wijziging van de ventilatiestand opvatten en opnieuw een commando versturen naar de Gateway enzovoorts. Om deze "loop" te voorkomen is onderstaande workaround nodig.
 
 ## Hardware aanmaken in Domoticz
 ### **1. Dummy hardware aanmaken**
 Als je al een hardware dummy hebt ga dan naar stap 2.
+
+***
 
 <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/domoticz_hardware_dummy.png" width="600">
 
@@ -88,8 +91,17 @@ endif
 endon
 ```
 
-* Pas **XXX.XXX.XXX.XXX** aan naar het ip-adres van jou Domoticz installatie. Indien je een andere poort gebruikt vervang je 80 door de poort waarop jou Domoticz installatie bereikbaar is.
-* Pas **YYY** aan naar het IDX van je schakelaar **'Ventilatie'** uit stap _3. Configureren van de schakelaar_
+* Vervang **XXX.XXX.XXX.XXX** met het ip-adres van jou Domoticz installatie. Indien je een andere poort gebruikt vervang je 80 door de poort waarop jou Domoticz installatie bereikbaar is.
+* Vervang **YYY** door het IDX van je schakelaar **'Ventilatie'** uit stap _3. Configureren van de schakelaar_
+* Vervang **rf**#Ventilationmode door de pluginnaam van je RF-plugin
 * Klik op **'Submit'**
 
 
+### **5. Uitschakelen van 'send to controller' in de RF-plugin**
+Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to controller' zijn uitgeschakeld.
+* Ga naar het tabblad **'Devices'** 
+* Zoek de RF-plugin en klik op **'Edit'**
+* Schakel het vinkje achter **'send to controller'** uit
+<img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/domoticz_gateway_disable_sendtocontroller.png" width="600">
+
+* Klik op **'Submit'**
