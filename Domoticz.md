@@ -57,7 +57,7 @@ _Level 10_ => http://xxx.xxx.xxx.xxx/tools?cmd=VENTMODE,AUTO \
 _Level 20_ => http://xxx.xxx.xxx.xxx/tools?cmd=VENTMODE,LOW \
 _Level 30_ => http://xxx.xxx.xxx.xxx/tools?cmd=VENTMODE,MIDDLE \
 _Level 40_ => http://xxx.xxx.xxx.xxx/tools?cmd=VENTMODE,HIGH \
-_Level 50_ => http://xxx.xxx.xxx.xxx/tools?cmd=VENTMODE,NOTHOME \
+_Level 50_ => http://xxx.xxx.xxx.xxx/tools?cmd=VENTMODE,NOTHOME 
 
     <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/domoticz_switches_ventilation_configuration.png" width="500">
 
