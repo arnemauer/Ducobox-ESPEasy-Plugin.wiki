@@ -9,7 +9,7 @@ In Ventilation Gateway's versie 5 en hoger zit een extra chip waarmee de gateway
 * Zoek de Serial Gateway-plugin en klik op **'Edit'**
 * Vink **'Disable gateway serial to use gateway as usb-cable for network tool'** aan
 
-   <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/sergw_configureren_usb_kabel.png" width="500"></td></tr></table>
+   <table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/sergw_configureren_usb_kabel.png" width="500"></td></tr></table>
 
 * Klik op **'Submit'**
 
