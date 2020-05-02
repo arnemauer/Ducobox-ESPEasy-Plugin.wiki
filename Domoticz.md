@@ -74,22 +74,23 @@ _Level 50_ => http://xxx.xxx.xxx.xxx/tools?cmd=VENTMODE,NOTHOME
 * Ga naar het tabblad **'Rules'** 
 * Kopieer de volgende rules naar het tekstvak:
 
-```on rf#Ventilationmode do
+```
+on rf#Ventilationmode do
   if [rf#Ventilationmode]=0
     SendToHTTP XXX.XXX.XXX.XXX,80,/json.htm?type=command&param=udevice&idx=YYY&nvalue=0&svalue=10
-endif
+  endif
   if [rf#Ventilationmode]=1
     SendToHTTP XXX.XXX.XXX.XXX,80,/json.htm?type=command&param=udevice&idx=YYY&nvalue=0&svalue=20
-endif
+  endif
   if [rf#Ventilationmode]=2
     SendToHTTP XXX.XXX.XXX.XXX,80,/json.htm?type=command&param=udevice&idx=YYY&nvalue=0&svalue=30
-endif
+  endif
   if [rf#Ventilationmode]=3
-    `SendToHTTP XXX.XXX.XXX.XXX,80,/json.htm?type=command&param=udevice&idx=YYY&nvalue=0&svalue=40
-endif
+    SendToHTTP XXX.XXX.XXX.XXX,80,/json.htm?type=command&param=udevice&idx=YYY&nvalue=0&svalue=40
+  endif
   if [rf#Ventilationmode]=4
     SendToHTTP XXX.XXX.XXX.XXX,80,/json.htm?type=command&param=udevice&idx=YYY&nvalue=0&svalue=50
-endif
+  endif
 endon
 ```
 
