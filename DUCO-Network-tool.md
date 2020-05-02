@@ -1,6 +1,6 @@
-De Duco Network Tool is een programma waarmee je via een computer de ducobox kan uitlezen en configureren. <br />De software is gratis te downloaden op de Duco website: [https://www.duco.eu/download-network-control-tool](https://www.duco.eu/download-network-control-tool). <br />
+De Duco Network Tool is een programma waarmee je via een computer de ducobox kan uitlezen en configureren. De software is gratis te downloaden op de Duco website: [https://www.duco.eu/download-network-control-tool](https://www.duco.eu/download-network-control-tool). <br />
 
-Voor het uitlezen van de de Ducobox is een usb kabel nodig die alleen verstrekt wordt aan monteurs. <br />De kabel is echter ook makkelijk zelf te maken (zie [DUCO Network tool - kabel maken](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/DUCO-Network-tool,-Kabel-maken)).
+Voor het uitlezen van de de Ducobox is een usb kabel nodig die alleen verstrekt wordt aan monteurs. De kabel is echter ook makkelijk zelf te maken (zie [DUCO Network tool - kabel maken](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/DUCO-Network-tool,-Kabel-maken)).
 
 ## Gateway als usb kabel (Versie 5 en hoger)
 In Ventilation Gateway's versie 5 en hoger zit een extra chip waarmee de gateway zich kan gedragen als usb kabel die je voor de Duco Network Tool kan gebruiken. Je kan deze functie inschakelen op de configuratiepagina van de Serial Gateway-plugin.
