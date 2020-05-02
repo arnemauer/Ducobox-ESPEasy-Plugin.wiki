@@ -62,7 +62,7 @@ _Level 50_ => http://xxx.xxx.xxx.xxx/tools?cmd=VENTMODE,NOTHOME
     <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/domoticz_switches_ventilation_configuration.png" width="500">
 
 ### **4. Activeren van rules in de gateway**
-* Open de gateway webpagina in je browser
+* Open de webpagina van de gateway in je browser
 * Ga naar het tabblad **'Tools'** en klik op **'Advanced'**
 * Vink "Rules" aan
 
