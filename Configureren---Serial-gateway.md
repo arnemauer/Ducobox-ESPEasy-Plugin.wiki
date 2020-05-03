@@ -3,6 +3,9 @@ De serial gateway sluit je met een kabel aan op de Ducobox. Je creëert daarmee 
 
 **LET OP: Sluit pas de gateway aan op de Ducobox nadat je de plugins hebt geconfigureerd!<br />Anders zal de gateway de seriële input van de Ducobox als commando's verwerken.**
 
+```diff
+- LET OP: Het aansluiten van de JACK-plug in de gateway zorgt voor kortsluiting in je Ducobox. Schakel altijd de Ducobox uit voordat je de JACK-plug inplugt in de gateway of verwijderd.
+```
 
 ## Configureren van de plugins
 De serial gateway kent vijf verschillende plugins. Afhankelijk van de apparaten die je uitleest moet je één of meerdere plugins activeren. Voor het uitlezen van alle waarden uit de Ducobox moet je bijvoorbeeld de Serial Gateway-plugin vier keer activeren.
