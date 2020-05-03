@@ -20,6 +20,23 @@ Alle seriële plugins zijn nu automatisch uitgeschakeld en zullen geen data meer
 * Sluit de gateway aan op een pc of laptop
 * Start de Duco Network Tool 
 
+## Servicemenu
+In het menu vind je de knop "Service". Wanneer je dit activeert krijg je de knop "Driver Log" in het menu (onder Service) en de knop "Commander" in het topmenu. Om de servicemode te activeren kun je een van de volgende wachtwoorden gebruiken:
+* peppi&kokki
+* peppienkokki
+* peppie&kokkie
+* peppieenkokkie
+* jupiler
+* stella
+* DucoNetworkTool
+
+### Driver Log
+Wanneer je driver log inschakelt dan zal de software per sessie een logfile aanmaken in  Mijn documenten/DucoDriver/Logs/. In de logfile zie je de seriële communicatie tussen de software en de Ducobox.
+
+### Commander
+Via de commander kun je realtime meekijken naar de seriële communicatie tussen de software en de Ducobox. 
+
+
 ## Screenshots
 In de onderstaande screenshots zie je hoe de gateway als CO2 sensor is aangemeld bij de ducobox.
 
