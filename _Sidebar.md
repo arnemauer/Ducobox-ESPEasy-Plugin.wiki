@@ -6,6 +6,7 @@
     * [Wifi instellen](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Wifi-instellen)
     * [RF gateway](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---RF-gateway)
     * [Serial gateway](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Serial-gateway)
+  * [Firmware update](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Firmware-update) 
   * [Duco Network Tool](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/DUCO-Network-tool)
   * **Integreren in andere systemen**
     * [Domoticz](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Domoticz)
