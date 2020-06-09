@@ -7,7 +7,7 @@ Het kan zijn dat de gateway niet reageert zoals je verwacht. Het is dan handig o
 
 * Open de webpagina van de gateway.
 * Ga naar het tabblad '**Tools**' en klik op '**Update Firmware**'. 
-<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/firmware_update_toolspage.png.png" width="550"></td></tr></table>
+<table><tr><td><img src="https://raw.githubusercontent.com/arnemauer/Ducobox-ESPEasy-Plugin/master/Screenshots/manual/firmware_update_toolspage.png" width="550"></td></tr></table>
 
 * Onder '**Firmware**' klik je op '**Bestand kiezen**'.
 * Selecteer het .bin bestand met daarin de firmware die je wilt flashen naar de gateway.
