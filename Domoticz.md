@@ -139,7 +139,34 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 
 * Vul de volgende velden in: \
 **Name**: "Ventilatie" (deze naam zie je terug op het dashboard) \
-**Sensor type**: "Switch" 
+**Sensor type**:   selecteer het type op basis van onderstaande tabel
+
+| Plugin | Uitgelezen waarde | Sensor Type|
+| --- | --- | --- |
+| Serial Gateway (P151) |  |  |
+
+
+
+<table cellspacing="0">
+<th>
+<td></td>
+<td></td>
+<td></td>
+
+</th>
+<tr>
+<td align="center"><sub><strong>Vocht Boxsensor</strong></sub></td>
+<td align="center"><sub><strong>Bedieningsschakelaar <br/>
+CO₂ Ruimtesensor</strong></sub></td>
+<td align="center"><sub><strong>Bedieningsschakelaar<br/>
+Vocht Ruimtesensor</strong></sub></td>
+</tr>
+
+
+</table>
+
+
+
 * Klik op **'Ok'**
 
     <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/domoticz_hardware_create_virtual_sensor.png" width="300">
