@@ -170,6 +170,42 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 <td></td>
 </tr>
 
+
+<tr>
+<td valign="top">Box Sensor - CO2 (152)</td>
+<td></td>
+<td></td>
+</tr>
+
+
+<tr>
+<td valign="top">Box Sensor - Temperature & humidity sensor (P153)</td>
+<td></td>
+<td></td>
+</tr>
+
+
+<tr>
+<td valign="top">External CO2 Sensor (CO2 & Temperature) (P154)</td>
+<td></td>
+<td></td>
+</tr>
+
+
+<tr>
+<td valign="top">External Humidity Sensor (P155)</td>
+<td></td>
+<td></td>
+</tr>
+
+
+<tr>
+<td valign="top">FanSpeed (P156)</td>
+<td></td>
+<td></td>
+</tr>
+
+
 </table>
 
 
