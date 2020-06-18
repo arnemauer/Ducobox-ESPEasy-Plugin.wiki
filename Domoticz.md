@@ -209,7 +209,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 <td valign="top">P156</td>
 <td valign="top">FanSpeed</td>
 <td></td>
-<td></td>
+<td>Counter???</td>
 </tr>
 
 
