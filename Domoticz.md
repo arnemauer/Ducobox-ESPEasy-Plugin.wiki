@@ -1,5 +1,6 @@
 Nadat je een Domoticz controller hebt toegevoegd kun je op de configuratiepagina van iedere plugin een IDX opgeven. De waarden van de plugin worden vervolgens automatisch naar Domoticz verstuurt. Voor het aansturen van ventilatie via de RF-plugin is er een workaround nodig. Op het moment dat je de ventilatiestand in Domoticz wijzigt zal Domoticz dit commando doorgeven aan de gateway. De gateway zal het commando verwerken en stuurt de nieuwe ventilatiestand terug naar Domoticz. Domoticz zal dit echter weer als wijziging van de ventilatiestand opvatten en opnieuw een commando versturen naar de Gateway enzovoorts. Om deze "loop" te voorkomen is onderstaande workaround nodig.
 
+# 1. RF-plugin en Domoticz
 ## Hardware aanmaken in Domoticz
 ### **1. Dummy hardware aanmaken**
 * Open de Domoticz webpagina in je browser
@@ -108,3 +109,12 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
     <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/domoticz_gateway_disable_sendtocontroller.png" width="600">
 
 * Klik op **'Submit'**
+
+
+# 2. Serial Gateway (P151) en Domoticz
+
+
+# 3. FanSpeed (P156) en Domoticz
+
+
+
