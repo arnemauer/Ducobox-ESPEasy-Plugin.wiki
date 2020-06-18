@@ -31,7 +31,6 @@ Je komt nu automatisch op de configuratiepagina van de RF plugin.
    * **Log serial messages to syslog**: zet dit aan tijdens het aanmeldproces - als je dit aanvinkt kun je de RF berichten van je Ducobox terugzien in de logs (na het aanmeldproces uitschakelen voor betere stabiliteit van de gateway).
 
 **Data Acquisition**
-   * **Send to Controller**: aanvinken als je de status wilt doorsturen naar Domoticz of een ander systeem.
    * **Interval**: Het aantal seconden tussen het versturen van de status naar Domoticz of een ander systeem.
 
 
