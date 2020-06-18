@@ -144,7 +144,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 
 <table cellspacing="0">
 <tr>
-<th>Pluginnummer</th>
+<th>Plugin<br/>nummer</th>
 <th>Plugin </th>
 <th>Uitgelezen waarde</th>
 <th>Sensor Type</th>
@@ -153,55 +153,55 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 <tr>
 <td rowspan="4" valign="top">P151</td>
 <td rowspan="4" valign="top">Serial Gateway</td>
-<td>Ventilationmode</td>
-<td></td>
-</tr>
-
-<tr>
 <td>Ventilation Percentage</td>
 <td></td>
 </tr>
 
 <tr>
 <td>Current fan value</td>
-<td></td>
+<td>?</td>
 </tr>
 
 <tr>
 <td>Countdown</td>
-<td></td>
+<td>Counter Incremental</td>
 </tr>
 
 
 <tr>
 <td valign="top">P152</td>
 <td valign="top">Box Sensor - CO2</td>
-<td></td>
-<td></td>
+<td>CO2 PPM</td>
+<td>Air Quality</td>
 </tr>
 
 
 <tr>
 <td valign="top">P153</td>
 <td valign="top">Box Sensor - Temperature & humidity sensor</td>
-<td></td>
-<td></td>
+<td>Temperatuur & Luchtvochtigheid</td>
+<td>Temp+Hum</td>
 </tr>
 
 
 <tr>
-<td valign="top">P154</td>
-<td valign="top">External CO2 Sensor (CO2 & Temperature)</td>
-<td></td>
-<td></td>
+<td rowspan="2" valign="top">P154</td>
+<td rowspan="2" valign="top">External CO2 Sensor (CO2 & Temperature)</td>
+<td>Temperatuur</td>
+<td>Temp</td>
+</tr>
+
+<tr>
+<td>CO2 PPM</td>
+<td>Air Quality</td>
 </tr>
 
 
 <tr>
 <td valign="top">P155</td>
 <td valign="top">External Humidity Sensor</td>
-<td></td>
-<td></td>
+<td>Temperatuur & Luchtvochtigheid</td>
+<td>Temp+Hum</td>
 </tr>
 
 
