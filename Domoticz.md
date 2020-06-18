@@ -141,27 +141,34 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 **Name**: "Ventilatie" (deze naam zie je terug op het dashboard) \
 **Sensor type**:   selecteer het type op basis van onderstaande tabel
 
-| Plugin | Uitgelezen waarde | Sensor Type|
-| --- | --- | --- |
-| Serial Gateway (P151) |  |  |
-
-
 
 <table cellspacing="0">
 <tr>
-<th></th>
-<th></th>
-<th></th>
+<th>Plugin </th>
+<th>Uitgelezen waarde</th>
+<th>Sensor Type</th>
 </tr>
 
 <tr>
+<td rowspan="4" valign="top">Serial Gateway (P151)</td>
+<td>Ventilationmode</td>
 <td></td>
-<td></td>
-<td></td>
-
-
 </tr>
 
+<tr>
+<td>Ventilation Percentage</td>
+<td></td>
+</tr>
+
+<tr>
+<td>Current fan value</td>
+<td></td>
+</tr>
+
+<tr>
+<td>Countdown</td>
+<td></td>
+</tr>
 
 </table>
 
