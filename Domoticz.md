@@ -148,18 +148,18 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 
 
 <table cellspacing="0">
-<th>
+<tr>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+
+<tr>
 <td></td>
 <td></td>
 <td></td>
 
-</th>
-<tr>
-<td align="center"><sub><strong>Vocht Boxsensor</strong></sub></td>
-<td align="center"><sub><strong>Bedieningsschakelaar <br/>
-CO₂ Ruimtesensor</strong></sub></td>
-<td align="center"><sub><strong>Bedieningsschakelaar<br/>
-Vocht Ruimtesensor</strong></sub></td>
+
 </tr>
 
 
