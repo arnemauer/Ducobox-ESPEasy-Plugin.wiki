@@ -151,70 +151,70 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 </tr>
 
 <tr>
-<td rowspan="4" valign="top">P151</td>
-<td rowspan="4" valign="top">Serial Gateway</td>
-<td>Ventilationmode</td>
+<td rowspan="4" valign="top"><sub>P151</sub></td>
+<td rowspan="4" valign="top"><sub>Serial Gateway</sub></td>
+<td><sub>Ventilationmode</sub></td>
 <td><sub>Als je de RF-gateway gebruikt dan is het niet nodig om deze waarde naar Domoticz te sturen. De RF-gateway verstuurt namelijk al de actuele ventilatiestand. Als je geen RF-gateway gebruikt dan volg je deze stappen "1. RF-plugin en Domoticz" maar dan voor de seriële plugin.</sub></td>
 </tr>
 
 <tr>
-<td>Ventilation Percentage</td>
-<td>Percentage</td>
+<td><sub>Ventilation Percentage</sub></td>
+<td><sub>Percentage</sub></td>
 </tr>
 
 <tr>
-<td>Current fan value</td>
-<td>?</td>
+<td><sub>Current fan value</sub></td>
+<td><sub>?</sub></td>
 </tr>
 
 <tr>
-<td>Countdown</td>
-<td>Counter Incremental</td>
-</tr>
-
-
-<tr>
-<td valign="top">P152</td>
-<td valign="top">Box Sensor - CO2</td>
-<td>CO2 PPM</td>
-<td>Air Quality</td>
+<td><sub>Countdown</sub></td>
+<td><sub>Counter Incremental</sub></td>
 </tr>
 
 
 <tr>
-<td valign="top">P153</td>
-<td valign="top">Box Sensor - Temperature & humidity sensor</td>
-<td>Temperatuur & Luchtvochtigheid</td>
-<td>Temp+Hum</td>
+<td valign="top"><sub>P152</sub></td>
+<td valign="top"><sub>Box Sensor - CO2</sub></td>
+<td><sub>CO2 PPM</sub></td>
+<td><sub>Air Quality</sub></td>
 </tr>
 
 
 <tr>
-<td rowspan="2" valign="top">P154</td>
-<td rowspan="2" valign="top">External CO2 Sensor (CO2 & Temperature)</td>
-<td>Temperatuur</td>
-<td>Temp</td>
-</tr>
-
-<tr>
-<td>CO2 PPM</td>
-<td>Air Quality</td>
+<td valign="top"><sub>P153</sub></td>
+<td valign="top"><sub>Box Sensor - Temperature & humidity sensor</sub></td>
+<td><sub>Temperatuur & Luchtvochtigheid</sub></td>
+<td><sub>Temp+Hum</sub></td>
 </tr>
 
 
 <tr>
-<td valign="top">P155</td>
-<td valign="top">External Humidity Sensor</td>
-<td>Temperatuur & Luchtvochtigheid</td>
-<td>Temp+Hum</td>
+<td rowspan="2" valign="top"><sub>P154</sub></td>
+<td rowspan="2" valign="top"><sub>External CO2 Sensor (CO2 & Temperature)</sub></td>
+<td><sub>Temperatuur</sub></td>
+<td><sub>Temp</sub></td>
+</tr>
+
+<tr>
+<td><sub>CO2 PPM</sub></td>
+<td><sub>Air Quality</sub></td>
 </tr>
 
 
 <tr>
-<td valign="top">P156</td>
-<td valign="top">FanSpeed</td>
+<td valign="top"><sub>P155</sub></td>
+<td valign="top"><sub>External Humidity Sensor</sub></td>
+<td><sub>Temperatuur & Luchtvochtigheid</sub></td>
+<td><sub>Temp+Hum</sub></td>
+</tr>
+
+
+<tr>
+<td valign="top"><sub>P156</sub></td>
+<td valign="top"><sub>FanSpeed</sub></td>
 <td></td>
-<td>Counter</td>
+<td><sub>Counter</sub></td>
 </tr>
 
 
