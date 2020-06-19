@@ -213,7 +213,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 <tr>
 <td valign="top"><sub>P156</sub></td>
 <td valign="top"><sub>FanSpeed</sub></td>
-<td>Ventilatorsnelheid (RPM)</td>
+<td><sub>Ventilatorsnelheid (RPM)</sub></td>
 <td><sub>SensorType: Custom Sensor <br/>Axis Label: RPM</sub></td>
 </tr>
 
