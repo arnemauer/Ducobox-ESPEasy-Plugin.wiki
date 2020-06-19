@@ -154,7 +154,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 <td rowspan="4" valign="top"><sub>P151</sub></td>
 <td rowspan="4" valign="top"><sub>Serial Gateway</sub></td>
 <td><sub>Ventilationmode</sub></td>
-<td><sub>Als je de RF-gateway gebruikt dan is het niet nodig om deze waarde naar Domoticz te sturen. De RF-gateway verstuurt namelijk al de actuele ventilatiestand. Als je geen RF-gateway gebruikt dan volg je deze stappen "1. RF-plugin en Domoticz" maar dan voor de seriële plugin.</sub></td>
+<td>Zie *</td>
 </tr>
 
 <tr>
@@ -219,7 +219,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 
 
 </table>
-
+** <sub>Als je de RF-gateway gebruikt dan is het niet nodig om deze waarde naar Domoticz te sturen. De RF-gateway verstuurt namelijk al de actuele ventilatiestand. Als je geen RF-gateway gebruikt dan volg je deze stappen "1. RF-plugin en Domoticz" maar dan voor de seriële plugin.</sub>
 
 
 * Klik op **'Ok'**
