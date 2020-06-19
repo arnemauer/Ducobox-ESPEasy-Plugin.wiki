@@ -230,7 +230,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 * Open de webpagina van de gateway in je browser
 * Ga naar het tabblad **'Controllers'** 
 
-    <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/gateway_controller_add.png" width="300">
+    <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/gateway_controller_add.png" width="600">
 
 
 * Klik op **'Add'**
@@ -239,7 +239,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 
 * Selecteer "Domoticz HTTP" en klik op **'Submit'**
 
-* Fill in: \
+* Vul de volgende velden in: \
 **Protocol**: Domoticz HTTP \
 **Controller IP**:	192.168.xxx.xxx (IP-adres van Domoticz) \
 **Controller Port**: 80 (http-poort van Domoticz) \
