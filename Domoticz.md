@@ -153,8 +153,13 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 <tr>
 <td rowspan="4" valign="top">P151</td>
 <td rowspan="4" valign="top">Serial Gateway</td>
+<td>Ventilationmode</td>
+<td>Als je de RF-gateway gebruikt dan is het niet nodig om deze waarde naar Domoticz te sturen. De RF-gateway verstuurt namelijk al de actuele ventilatiestand. Als je geen RF-gateway gebruikt dan volg je deze stappen [1. RF-plugin en Domoticz](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Domoticz#1-rf-plugin-en-domoticz) maar dan voor de seriële plugin.</td>
+</tr>
+
+<tr>
 <td>Ventilation Percentage</td>
-<td></td>
+<td>?</td>
 </tr>
 
 <tr>
