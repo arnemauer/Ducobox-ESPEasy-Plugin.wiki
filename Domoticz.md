@@ -262,6 +262,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 * Ga naar het tabblad **'Devices'** 
 * Klik op **'Edit'** bij de plugin waarvan je de waarde wilt versturen naar Domoticz.
 
+    <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/gateway_plugin_sendtocontroller.png" width="600">
 
 
 * Ga naar het tabblad **"Switches"** en zoek de schakelaar **"Ventilatie"**.
