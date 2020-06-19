@@ -169,7 +169,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 
 <tr>
 <td><sub>Countdown</sub></td>
-<td><sub>Counter Incremental</sub></td>
+<td><sub>SensorType: Custom Sensor <br/>Axis Label: Seconden</sub></td>
 </tr>
 
 
@@ -214,7 +214,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 <td valign="top"><sub>P156</sub></td>
 <td valign="top"><sub>FanSpeed</sub></td>
 <td>Ventilatorsnelheid (RPM)</td>
-<td><sub>Counter</sub></td>
+<td><sub>SensorType: Custom Sensor <br/>Axis Label: RPM</sub></td>
 </tr>
 
 
