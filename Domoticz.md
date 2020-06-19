@@ -222,7 +222,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
  * <sub>Als je de RF-gateway gebruikt dan is het niet nodig om deze waarde naar Domoticz te sturen. De RF-gateway verstuurt namelijk al de actuele ventilatiestand. Als je geen RF-gateway gebruikt dan volg je deze stappen "1. RF-plugin en Domoticz" maar dan voor de seriële plugin.</sub>
 <br />
 
-    <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/domoticz_hardware_create_virtual_sensor.png" width="300">
+    <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/domoticz_hardware_create_virtual_sensor.png" width="600">
 
 * Klik op **'Ok'**
 
@@ -235,7 +235,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 
 * Klik op **'Add'**
 
-    <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/gateway_controller_add_domoticz_http.png" width="300">
+    <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/gateway_controller_add_domoticz_http.png" width="600">
 
 * Selecteer "Domoticz HTTP" en klik op **'Submit'**
 
@@ -248,7 +248,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 **Controller Password**: - invullen als je inloggen in Domoticz hebt geactiveerd - 	\
 **Enabled**: aanvinken
 
-    <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/gateway_controller_configure_domoticz_http.png" width="300">
+    <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/gateway_controller_configure_domoticz_http.png" width="600">
 
 
 
