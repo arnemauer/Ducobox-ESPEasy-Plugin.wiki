@@ -226,6 +226,10 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 
 * Klik op **'Ok'**
 
+**IDX opzoeken**
+* Ga naar het menu **'Setup'** en klik op **'Devices'**
+* Zoek de sensor die je net hebt aangemaakt in de lijst en schrijf het IDX op. 
+
 ### **3. Configureren van de Domoticz controller in de gateway (eenmalig)**
 * Open de webpagina van de gateway in je browser
 * Ga naar het tabblad **'Controllers'** 
@@ -237,7 +241,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 
     <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/gateway_controller_add_domoticz_http.png" width="600">
 
-* Selecteer "Domoticz HTTP" en klik op **'Submit'**
+* Selecteer **"Domoticz HTTP"** en klik op **'Submit'**
 
 * Vul de volgende velden in: \
 **Protocol**: Domoticz HTTP \
@@ -250,6 +254,13 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 
     <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/gateway_controller_configure_domoticz_http.png" width="600">
 
+* Klik op **'Submit'**
+
+
+### **4. De IDX instellen in de gateway
+* Open de webpagina van de gateway in je browser
+* Ga naar het tabblad **'Devices'** 
+* Klik op **'Edit'** bij de plugin waarvan je de waarde wilt versturen naar Domoticz.
 
 
 
@@ -259,17 +270,6 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 
 
 
-
-### 9. Find IDX
-* Go to the Domoticz controlpanel 
-* Go to Setup => Device
-* Find device 'VentilationModeReceiver' and write down the IDX.
-
-
-### 10. Configure IDX
-* Go to the ESP Easy webpage (http://192.168.x.x)
-* Go to 'Devices' 
-* Find 'DUCO ventilation remote' and click on 'Edit'
 * Check "Send to Controller"	
 * Fill the IDX of 'VentilationModeReceiver' you wrote down earlier in the field IDX
 * Click on 'Save'
