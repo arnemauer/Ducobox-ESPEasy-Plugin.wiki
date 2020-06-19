@@ -264,7 +264,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 
 * Vul de volgende velden in: \
 **Send to Controller**: aanvinken \
-**IDX**: vul hier het IDX in \
+**IDX**: vul hier het IDX in 
 
     <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/gateway_plugin_sendtocontroller.png" width="300">
 
