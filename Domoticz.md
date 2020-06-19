@@ -164,7 +164,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 
 <tr>
 <td><sub>Current fan value</sub></td>
-<td><sub>?</sub></td>
+<td><sub>Percentage</sub></td>
 </tr>
 
 <tr>
