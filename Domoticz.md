@@ -222,17 +222,61 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
  * <sub>Als je de RF-gateway gebruikt dan is het niet nodig om deze waarde naar Domoticz te sturen. De RF-gateway verstuurt namelijk al de actuele ventilatiestand. Als je geen RF-gateway gebruikt dan volg je deze stappen "1. RF-plugin en Domoticz" maar dan voor de seriële plugin.</sub>
 <br />
 
+    <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/domoticz_hardware_create_virtual_sensor.png" width="300">
 
 * Klik op **'Ok'**
 
-    <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/domoticz_hardware_create_virtual_sensor.png" width="300">
 
 
  
-### **3. Configureren van de sensor (alleen voor Sensor Type 'Counter')**
+### **3. Configureren van de Domoticz controller in de gateway**
+* Open de webpagina van de gateway in je browser
+* Ga naar het tabblad **'Controllers'** 
+
+    <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/gateway_controller_add.png" width="300">
+
+
+* Klik op **'Add'**
+
+    <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/gateway_controller_add_domoticz_http.png" width="300">
+
+* Selecteer "Domoticz HTTP" en klik op **'Submit'**
+
+* Fill in: \
+**Protocol**: Domoticz HTTP	\ 
+**Controller IP**:	192.168.xxx.xxx (IP-adres van Domoticz) \
+**Controller Port**: 80 (http-poort van Domoticz) \
+**Use Extended Credentials: <aanvinken als je inloggen in Domoticz hebt geactiveerd>	**: 
+**Controller User**: <invullen als je inloggen in Domoticz hebt geactiveerd>	\
+**Controller Password**: <invullen als je inloggen in Domoticz hebt geactiveerd>	\
+**Enabled**: aanvinken
+
+    <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/gateway_controller_configure_domoticz_http.png" width="300">
+
+
+
+
 * Ga naar het tabblad **"Switches"** en zoek de schakelaar **"Ventilatie"**.
 
     <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/domoticz_switches_new_virtual_sensor.png" width="600">
+
+
+
+
+### 9. Find IDX
+* Go to the Domoticz controlpanel 
+* Go to Setup => Device
+* Find device 'VentilationModeReceiver' and write down the IDX.
+
+
+### 10. Configure IDX
+* Go to the ESP Easy webpage (http://192.168.x.x)
+* Go to 'Devices' 
+* Find 'DUCO ventilation remote' and click on 'Edit'
+* Check "Send to Controller"	
+* Fill the IDX of 'VentilationModeReceiver' you wrote down earlier in the field IDX
+* Click on 'Save'
+
 
 
 
