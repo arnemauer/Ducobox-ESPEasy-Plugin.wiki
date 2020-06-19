@@ -138,7 +138,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 <br /><br />
 
 * Vul de volgende velden in: \
-**Name**: "Ventilatie" (deze naam zie je terug op het dashboard) \
+**Name**: "Bijvoorbeeld: keuken Co2" (deze naam zie je terug op het dashboard) \
 **Sensor type**:   selecteer het type op basis van onderstaande tabel
 
 
@@ -213,7 +213,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 <tr>
 <td valign="top"><sub>P156</sub></td>
 <td valign="top"><sub>FanSpeed</sub></td>
-<td></td>
+<td>Ventilatorsnelheid (RPM)</td>
 <td><sub>Counter</sub></td>
 </tr>
 
@@ -229,7 +229,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 
 
  
-### **3. Configureren van de schakelaar**
+### **3. Configureren van de sensor (alleen voor Sensor Type 'Counter')**
 * Ga naar het tabblad **"Switches"** en zoek de schakelaar **"Ventilatie"**.
 
     <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/domoticz_switches_new_virtual_sensor.png" width="600">
