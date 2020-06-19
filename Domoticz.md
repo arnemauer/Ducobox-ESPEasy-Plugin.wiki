@@ -240,7 +240,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 * Selecteer "Domoticz HTTP" en klik op **'Submit'**
 
 * Fill in: \
-**Protocol**: Domoticz HTTP \ 
+**Protocol**: Domoticz HTTP \
 **Controller IP**:	192.168.xxx.xxx (IP-adres van Domoticz) \
 **Controller Port**: 80 (http-poort van Domoticz) \
 **Use Extended Credentials**: - aanvinken als je inloggen in Domoticz hebt geactiveerd -  \
