@@ -257,7 +257,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 * Klik op **'Submit'**
 
 
-### **4. De IDX instellen in de gateway
+### **4. De IDX instellen in de gateway**
 * Open de webpagina van de gateway in je browser
 * Ga naar het tabblad **'Devices'** 
 * Klik op **'Edit'** bij de plugin waarvan je de waarde wilt versturen naar Domoticz.
