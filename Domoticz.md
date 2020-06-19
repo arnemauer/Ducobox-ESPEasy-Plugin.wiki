@@ -226,10 +226,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 
 * Klik op **'Ok'**
 
-
-
- 
-### **3. Configureren van de Domoticz controller in de gateway**
+### **3. Configureren van de Domoticz controller in de gateway (eenmalig)**
 * Open de webpagina van de gateway in je browser
 * Ga naar het tabblad **'Controllers'** 
 
@@ -243,12 +240,12 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 * Selecteer "Domoticz HTTP" en klik op **'Submit'**
 
 * Fill in: \
-**Protocol**: Domoticz HTTP	\ 
+**Protocol**: Domoticz HTTP \ 
 **Controller IP**:	192.168.xxx.xxx (IP-adres van Domoticz) \
 **Controller Port**: 80 (http-poort van Domoticz) \
-**Use Extended Credentials: <aanvinken als je inloggen in Domoticz hebt geactiveerd>	**: 
-**Controller User**: <invullen als je inloggen in Domoticz hebt geactiveerd>	\
-**Controller Password**: <invullen als je inloggen in Domoticz hebt geactiveerd>	\
+**Use Extended Credentials**: - aanvinken als je inloggen in Domoticz hebt geactiveerd -  \
+**Controller User**: - invullen als je inloggen in Domoticz hebt geactiveerd - 	\
+**Controller Password**: - invullen als je inloggen in Domoticz hebt geactiveerd - 	\
 **Enabled**: aanvinken
 
     <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/gateway_controller_configure_domoticz_http.png" width="300">
