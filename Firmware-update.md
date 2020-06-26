@@ -20,4 +20,4 @@ Het kan zijn dat de gateway niet reageert zoals je verwacht. Het is dan handig o
 * De update is voltooid.
 
 # update via de usbpoort
-
+volgt...
