@@ -41,6 +41,7 @@ Enkele clients zijn:
 2. Controleer in het tabblad 'Logging' of de berichten binnenkomen bij in Home Assistant.
 
 ## 3. Configureren van de Ventilation Gateway
+**Configureren van de gateway**
 * Open de webpagina van de gateway in je browser
 * Ga naar het tabblad **'Controllers'** 
 
@@ -66,7 +67,9 @@ Enkele clients zijn:
 
 * Klik op **'Submit'**
 
-
+**Controleren MQTT-berichten **
+* Controleer in de ventilation gateway de systeemnaam via **Tools **-> **Advanced **-> **Check variables**
+* Controleer nu in je MQTT client op je werkplek of je MQTT berichten kan ontvangen op %sysname%/# (in dit voorbeeld /VentilationGateway/#)
 
 
 ## 4. Configureren van Home Assistant
