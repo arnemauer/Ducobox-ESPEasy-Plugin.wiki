@@ -8,19 +8,19 @@ Deze handleiding bestaat uit de volgende stappen:
 
 
 
-# 1. Op Home Assistant - installeer en configureer de standaard MQTT broker via de add-on store
+## 1. Op Home Assistant - installeer en configureer de standaard MQTT broker via de add-on store
 
 
 
-# 2. Controleer dat je MQTT berichten kan ontvangen en verzenden via client op je client OS
+## 2. Controleer dat je MQTT berichten kan ontvangen en verzenden via client op je client OS
 
 
 
-# 3. Configureren van de Ventilation Gateway
+## 3. Configureren van de Ventilation Gateway
 
 
 
-# 4. Configureren van Home Assistant
+## 4. Configureren van Home Assistant
 
 
 
