@@ -74,10 +74,174 @@ Enkele clients zijn:
 
 ## 4. Configureren van Home Assistant
 
-cc
 
 
+**VANAF HIER WORK IN PROGRESS!**
+Configureer de sensor data in configurations.yaml
+ 
+sensor duco:
 
+  - platform: mqtt
+
+    state_topic: "VentilationGateway/Ventilatie_gateway_RF/Ventilationmode"
+
+    name: "DUCO info"
+
+  - platform: mqtt
+
+    state_topic: "VentilationGateway/DucoRoomTemp/Temperature"
+
+    name: "DUCO temperature"
+
+    unit_of_measurement: 'ºC'
+
+  - platform: mqtt
+
+    state_topic: "VentilationGateway/DucoBoxsensor/Temperature"
+
+    name: "DUCO Box temperature"
+
+    unit_of_measurement: 'ºC'
+
+  - platform: mqtt
+
+    state_topic: "VentilationGateway/DucoCo2Sensor/CO2_PPM"
+
+    name: "DUCO CO2"
+
+    unit_of_measurement: 'ppm'
+
+  - platform: mqtt
+
+    state_topic: "VentilationGateway/DucoBoxsensor/Relative_humidity"
+
+    name: "DUCO Humidity"
+
+    unit_of_measurement: '%'
+
+  - platform: mqtt
+
+    state_topic: "VentilationGateway/DucoFanspeed/FanSpeed"
+
+    name: "DUCO actual fan speed"
+
+    unit_of_measurement: 'rpm'
+
+ 
+
+Configureer de switches in configurations.yaml
+ 
+
+fan mqtt:
+
+  - platform: mqtt
+
+    name: "Ducobox Laag"
+
+    command_topic: "VentilationGateway/cmd"
+
+    state_topic: "VentilationGateway/Ventilatie_gateway_RF/Ventilationmode"
+
+    payload_on: "VENTMODE,LOW,0"
+
+    payload_off: "VENTMODE,AUTO,0"
+
+    qos: 0
+
+  - platform: mqtt
+
+    name: "Ducobox Middel"
+
+    command_topic: "VentilationGateway/cmd"
+
+    state_topic: "VentilationGateway/Ventilatie_gateway_RF/Ventilationmode"
+
+    payload_on: "VENTMODE,MIDDLE,0"
+
+    payload_off: "VENTMODE,AUTO,0"
+
+    qos: 0
+
+  - platform: mqtt
+
+    name: "Ducobox Hoog"
+
+    command_topic: "VentilationGateway/cmd"
+
+    state_topic: "VentilationGateway/Ventilatie_gateway_RF/Ventilationmode"
+
+    payload_on: "VENTMODE,HIGH,0"
+
+    payload_off: "VENTMODE,AUTO,0"
+
+    qos: 0
+
+  - platform: mqtt
+
+    name: "Ducobox AUTO"
+
+    command_topic: "VentilationGateway/cmd"
+
+    state_topic: "VentilationGateway/Ventilatie_gateway_RF/Ventilationmode"
+
+    payload_on: "VENTMODE,AUTO,0"
+
+    payload_off: "VENTMODE,AUTO,0"
+
+    qos: 0
+
+ 
+
+Configureer de cards in Lovelace
+ 
+
+  - badges: []
+
+    cards:
+
+      - entities:
+
+          - entity: sensor.duco_info
+
+          - entity: sensor.duco_actual_fan_speed
+
+          - entity: sensor.duco_temperature
+
+          - entity: sensor.duco_co2
+
+          - entity: sensor.duco_humidity
+
+          - entity: sensor.duco_box_temperature
+
+        title: Duco Box Silent
+
+        type: entities
+
+      - entities:
+
+          - entity: fan.ducobox_auto
+
+          - entity: fan.ducobox_laag
+
+          - entity: fan.ducobox_middel
+
+          - entity: fan.ducobox_hoog
+
+        show_header_toggle: false
+
+        title: Duco Schakelaars
+
+        type: entities
+
+    icon: 'mdi:fan'
+
+    path: duco
+
+    title: Duco
+
+ 
+
+Nu ben je klaar, er zijn mooiere cards en switches opties maar dit is ene eerste werkende setup.
 
 
 
