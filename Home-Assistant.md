@@ -12,7 +12,7 @@ Deze handleiding bestaat uit de volgende stappen:
 Om MQTT berichten te kunnen ontvangen en versturen in Home Assistant moet je een MQTT broker installeren. 
 
 **Maak eerst een mosquito gebruiker aan:**
-1. Klik binnen Home Assistant op Instellingen -> Gebruikers -> Add User. 
+1. Klik binnen Home Assistant op **Instellingen **-> **Gebruikers **->** Add User**. 
 2. De naam en gebruikersnaam mogen hetzelfde zijn. 
 3. Vul het wachtwoord in en bevestig het wachtwoord. 
 4. De gebruiker hoeft geen beheerder te zijn.
