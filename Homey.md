@@ -35,12 +35,14 @@ De andere velden kunnen leeg blijven
 
 Sla de flow op en herhaal bovenstaande voor de andere links (AUTO,LOW,MIDDLE en NOTHOME)
 
-Mijn flows:
-https://homey.app/nl-nl/flow/4RyyzC/
-https://homey.app/nl-nl/flow/KUGyzC/
-https://homey.app/nl-nl/flow/8zKyzC/
-https://homey.app/nl-nl/flow/WZNyzC/
-https://homey.app/nl-nl/flow/UHQyzC/
+
+
+**Mijn flows:**
+**https://homey.app/nl-nl/flow/4RyyzC/**
+**https://homey.app/nl-nl/flow/KUGyzC/**
+**https://homey.app/nl-nl/flow/8zKyzC/**
+**https://homey.app/nl-nl/flow/WZNyzC/**
+**https://homey.app/nl-nl/flow/UHQyzC/**
 
 
 **Met dank aan Harry Gobits voor deze handleiding.**
