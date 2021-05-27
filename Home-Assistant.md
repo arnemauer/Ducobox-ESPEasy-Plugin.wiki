@@ -41,8 +41,33 @@ Enkele clients zijn:
 2. Controleer in het tabblad 'Logging' of de berichten binnenkomen bij in Home Assistant.
 
 ## 3. Configureren van de Ventilation Gateway
+* Open de webpagina van de gateway in je browser
+* Ga naar het tabblad **'Controllers'** 
 
-cc
+    <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/gateway_controller_add.png" width="600">
+
+
+* Klik op **'Add'**
+
+    <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/gateway_controller_add_domoticz_http.png" width="600">
+
+* Selecteer **"Home Assistant (openHAB) MQTT"** en klik op **'Submit'**
+
+* Vul de volgende velden in: \
+**Protocol**: Home Assistant (openHAB) MQTT \
+**Controller IP**:	192.168.xxx.xxx (IP-adres van Home Assistant) \
+**Controller Port**: 1883 (mqtt-poort van Domoticz) \
+**Use Extended Credentials**: - aanvinken -  \
+**Controller User**: - vul hier de gebruikersnaam van je Mosquitto gebruiker in- 	\
+**Controller Password**: - vul hier het wachtwoord van je Mosquitto gebruiker in - 	\
+**Enabled**: aanvinken
+
+<table><tr><td><img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/images/Home Assistant/gateway_configure_mqtt_controller.png" width="500"></td></tr></table>
+
+* Klik op **'Submit'**
+
+
+
 
 ## 4. Configureren van Home Assistant
 
