@@ -62,7 +62,7 @@ Enkele clients zijn:
 **Controller Password**: - vul hier het wachtwoord van je Mosquitto gebruiker in - 	\
 **Enabled**: aanvinken
 
-<table><tr><td><img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/images/Home Assistant/gateway_configure_mqtt_controller.png" width="500"></td></tr></table>
+<table><tr><td><img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/images/Home%20Assistant/gateway_configure_mqtt_controller.png" width="500"></td></tr></table>
 
 * Klik op **'Submit'**
 
