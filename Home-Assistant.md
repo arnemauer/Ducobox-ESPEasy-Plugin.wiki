@@ -68,7 +68,7 @@ Enkele clients zijn:
 * Klik op **'Submit'**
 
 **Controleren MQTT-berichten**
-* Controleer in de ventilation gateway de systeemnaam via **Tools **-> **Advanced **-> **Check variables**
+* Controleer in de ventilation gateway de systeemnaam via **Tools**-> **Advanced**-> **Check variables**
 * Controleer nu in je MQTT client op je werkplek of je MQTT berichten kan ontvangen op %sysname%/# (in dit voorbeeld /VentilationGateway/#)
 
 
