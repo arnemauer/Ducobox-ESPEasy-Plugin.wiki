@@ -1,6 +1,6 @@
 De vocht ruimtesensor/bedieningsschakelaar leest de vochtigheid en de temperatuur uit. <br />Om deze waarden uit te lezen activeer je de "External Humidity sensor"-plugin. 
 
-# Configureren van External Humidity Sensor (P156) 
+# Configureren van External Humidity Sensor (P155) 
 
 ## Plugin activeren
 Om de plugin te activeren volg je de volgende stappen:
