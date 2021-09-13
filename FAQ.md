@@ -4,7 +4,7 @@ Indien het niet lukt om de gateway te koppelen, check de onderstaande lijst:
 * Is de afstand tussen de Ducobox en de gateway MINIMAAL 1 meter?
 
 
-**2. De ESP8266 crashed regelmatig. **
+**2. De ESP8266 crashed regelmatig.**
 Mogelijke oorzaken:
 * onstabiele voeding/adapter -> vervang de adapter door een kwalitatief goede adapter die minimaal 1A kan leveren
 * slechte kwaliteit kabel -> gebruik een zo kort mogelijke kwalitatieve kabel 
