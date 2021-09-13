@@ -1,10 +1,11 @@
-**1. Het lukt niet om de gateway aan te melden op de Ducobox / De gateway heeft wel een adres ontvangen maar reageert niet op het veranderen van de ventilatiestand via de gateway**
+## 1. Het lukt niet om de gateway aan te melden op de Ducobox / De gateway heeft wel een adres ontvangen maar reageert niet op het veranderen van de ventilatiestand via de gateway
+
 Indien het niet lukt om de gateway te koppelen, check de onderstaande lijst:
 * Staat de Ducobox in installermode tijdens het koppelen?
 * Is de afstand tussen de Ducobox en de gateway MINIMAAL 1 meter?
 
 
-**2. De ESP8266 crashed regelmatig.**
+## 2. De ESP8266 crashed regelmatig.
 Mogelijke oorzaken:
 * onstabiele voeding/adapter -> vervang de adapter door een kwalitatief goede adapter die minimaal 1A kan leveren
 * slechte kwaliteit kabel -> gebruik een zo kort mogelijke kwalitatieve kabel 
