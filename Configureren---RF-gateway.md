@@ -23,7 +23,7 @@ Je komt nu automatisch op de configuratiepagina van de RF plugin.
    * **Enabled**: vink dit vak aan
 **Sensor**
    * **GPIO ← Interrupt pin (CC1101)**: pin waarop de interrupt van de CC1101 binnenkomt (standaard GPIO-5 (D1) )
-   * **GPIO → Status LED**: pin waarop je de activiteit van de CC1101 d.m.v. een led ziet (Blauwe led = GPIO-5 (D2), Groene led = GPIO-0 (D3) )
+   * **GPIO → Status LED**: pin waarop je de activiteit van de CC1101 d.m.v. een led ziet (Blauwe led = GPIO-4 (D2), Groene led = GPIO-0 (D3) )
 
 **Remote RF Controls**
    * **Network ID (HEX)**: NIET INVULLEN. Dit is het netwerkadres van je Ducobox. Nadat de gateway succesvol is gekoppeld zal het netwerkadres automatisch ingevuld worden.
