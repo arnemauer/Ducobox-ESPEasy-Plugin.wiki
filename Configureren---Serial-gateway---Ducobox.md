@@ -32,7 +32,7 @@ Om de plugin te activeren volg je de volgende stappen:
    * **Enabled**: vink dit vak aan
 
 * **Sensor**
-   * **GPIO → Status LED**: optioneel: pin waarop je seriële activiteit d.m.v. een led ziet (Blauwe led = GPIO-5 (D2), Groene led = GPIO-0 (D3) )
+   * **GPIO → Status LED**: optioneel: pin waarop je seriële activiteit d.m.v. een led ziet (Blauwe led = GPIO-4 (D2), Groene led = GPIO-0 (D3) )
 
    * **Output Value Type:**: Selecteer hier de waarde die je uit wilt lezen. Er moet altijd één plugin zijn waarbij "**Ventilationmode (main plugin)**" is geselecteerd.
    * **Log serial messages to syslog**: optioneel - als je dit aanvinkt kun je de seriële berichten van je Ducobox terugzien in de logs
