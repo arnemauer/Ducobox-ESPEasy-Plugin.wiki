@@ -1,5 +1,3 @@
-> :warning: **LET OP**: De afstand tussen de gateway en de ducobox moet minimaal 60cm zijn voor een goede werking! Wanneer twee radio's dicht bij elkaar staan dan kunnen ze elkaar niet verstaan en kun je de Ducobox niet aansturen.
-
 # Benodigde hardware:
 - WEMOS D1 of een ander ESP8266 variant
 - Mini Micro JST 2.0 PH 5-Pin Connector plug met Draden
