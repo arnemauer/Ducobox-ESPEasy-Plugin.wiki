@@ -88,11 +88,12 @@ Als deze gegevens niet zijn ingevuld controleer dan de weblog voor meer informat
 
 ## Aansturen ventilatiestand met een commando
 * Ga naar het tabblad ‘**devices**’
-* Vul het volgende commando in: VENTMODE,<MODE>,<PERCENTAGE>,<BUTTON_PRESSES>
+* Vul het volgende commando in: VENTMODE,**MODE**,**PERCENTAGE**,**BUTTON_PRESSES**
 
-* <MODE> = AUTO, LOW, MIDDLE, HIGH, NOTHOME, PERMANENTLOW, PERMANENTMIDDLE, PERMANENTHIGH
-* <PERCENTAGE> = overrule percentage 0 - 100%
-* <BUTTON_PRESSES> = aantal keer dat op een knop is gedrukt (1, 2, 3). normale knopconfiguratie is 1x drukken = 15 min; 2x drukken = 30 min; 3x drukken = 45 min;
+
+   * **MODE** = AUTO, LOW, MIDDLE, HIGH, NOTHOME, PERMANENTLOW, PERMANENTMIDDLE, PERMANENTHIGH
+   * **PERCENTAGE** = overrule percentage 0 - 100%
+   * **BUTTON_PRESSES** = aantal keer dat op een knop is gedrukt (1, 2, 3). normale knopconfiguratie is 1x drukken = 15 min; 2x drukken = 30 min; 3x drukken = 45 min;
 
 Hetzelfde commando kan ook via HTTP of MQTT verstuurd worden naar de gateway. Zie: https://www.letscontrolit.com/wiki/index.php/ESPEasy_Command_Reference
 
