@@ -271,3 +271,22 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
 * Klik op **'Submit'**
 
 
+## Workaround voor P152	Box Sensor - CO2 & P154	External CO2 Sensor
+For sending data to domoticz for an "air quality" device we need to use this url:
+/json.htm?type=command&param=udevice&idx=IDX&**nvalue**=PPM
+
+The problem is espeasy sends all values with the parameter **svalue**=1234&nvalue=0. 
+
+**Workaround**
+Enable the Rules in ESPEasy and add this rule:
+Where:
+< DUCO_CO2_SENSOR> = Devicename of the MHZ19 unit in ESPEASY
+< DomoticsIP> = IP address of your domoticz server
+< port> = port used by your domoticz server
+< IDX> = The IDX of the device in Domoticz
+
+`on <DUCO_CO2_SENSOR>#CO2_PPMdo
+  SendToHTTP,<DomoticsIP>,<port>,/json.htm?type=command&param=udevice&idx=<IDX>&nvalue=[DUCO_CO2_SENSOR#CO2_PPM]`
+
+It's important to remove de idx from the device configuration page! Otherwise espeasy will also send the co2 ppm value with nvalue=0.
+
