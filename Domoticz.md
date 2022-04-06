@@ -222,7 +222,7 @@ Om te voorkomen dat de RF-plugin zelf data naar Domoticz stuurt moet de 'send to
  * <sub>Als je de RF-gateway gebruikt dan is het niet nodig om deze waarde naar Domoticz te sturen. De RF-gateway verstuurt namelijk al de actuele ventilatiestand. Als je geen RF-gateway gebruikt dan volg je deze stappen "1. RF-plugin en Domoticz" maar dan voor de seriële plugin.</sub>
 <br />
 
-    <img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/domoticz_hardware_create_virtual_sensor.png" width="600">
+<img src="https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/raw/master/Screenshots/manual/domoticz_hardware_create_virtual_sensor.png" width="400">
 
 * Klik op **'Ok'**
 
