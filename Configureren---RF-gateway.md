@@ -2,6 +2,8 @@
 ## Extra stappen bij een zelf gecompileerde versie 
 Wanneer je geen gebruik maakt van de .bin firmware maar de broncode zelf gaat compileren dan moet je een aantal extra stappen nemen voordat je de plugins kan instellen. Zie ["Hardware RF Gateway extra stappen zelf gecompileerde firmware"](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Hardware---RF-Gateway---extra-stappen-zelf-gecompileerde-firmware).
 
+> :warning: **LET OP**: De afstand tussen de gateway en de ducobox moet minimaal 60cm zijn voor een goede werking! Wanneer twee radio's dicht bij elkaar staan dan kunnen ze elkaar niet verstaan en kun je de Ducobox niet aansturen.
+
 ## Plugin activeren
 Om de plugin te activeren volg je de volgende stappen:
 
