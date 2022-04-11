@@ -8,6 +8,7 @@
     * [RF gateway](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---RF-gateway)
     * [Serial gateway](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Serial-gateway)
     * [Firmware update](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Firmware-update) 
+    * [FAQ](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/FAQ)
   * [RF Protocol](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/RF-Protocol)
   * [Duco Network Tool](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/DUCO-Network-tool)
   * **Integreren in andere systemen**
