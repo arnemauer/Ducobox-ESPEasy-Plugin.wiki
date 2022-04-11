@@ -4,6 +4,7 @@
     * [Serial Gateway](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Hardware---Serial-Gateway)
   * **Configuratie**
     * [Wifi instellen](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Wifi-instellen)
+    * [Hardware versie 8.4](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Hardware-Versie-8.4)
     * [RF gateway](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---RF-gateway)
     * [Serial gateway](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Configureren---Serial-gateway)
     * [Firmware update](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Firmware-update) 
