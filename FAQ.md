@@ -4,8 +4,12 @@ Indien het niet lukt om de gateway te koppelen, check de onderstaande lijst:
 * Staat de Ducobox in installermode tijdens het koppelen?
 * Is de afstand tussen de Ducobox en de gateway MINIMAAL 1 meter?
 
+## 2. De gateway is onbereikbaar
+* Maak de kabel naar de Ducobox los en controleer of de gateway weer bereikbaar is.
+Wanneer er geen seriële plugin actief is gaan de Ducobox en de gateway tegen elkaar praten. De ducobox zegt "dit commando ken ik niet" waarna de gateway reageert met "commando 'dit commando ken ik niet' ken ik niet", waarna de ducobox daar weer op reageert. Dit berichtenverkeer gaat zo snel dat de gateway via wifi niet meer bereikbaar is. Je kan dit oplossing door een taak met de seriële plugin te activeren. 
 
-## 2. De ESP8266 crashed regelmatig.
+
+## 3. De ESP8266 crashed regelmatig.
 Mogelijke oorzaken:
 * onstabiele voeding/adapter -> vervang de adapter door een kwalitatief goede adapter die minimaal 1A kan leveren
 * slechte kwaliteit kabel -> gebruik een zo kort mogelijke kwalitatieve kabel 
