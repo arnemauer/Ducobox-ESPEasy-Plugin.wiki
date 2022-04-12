@@ -285,7 +285,7 @@ Where:
 < port> = port used by your domoticz server
 < IDX> = The IDX of the device in Domoticz
 
-`on <DUCO_CO2_SENSOR>#CO2_PPMdo
+`on <DUCO_CO2_SENSOR>#CO2_PPM do
   SendToHTTP,<DomoticsIP>,<port>,/json.htm?type=command&param=udevice&idx=<IDX>&nvalue=[DUCO_CO2_SENSOR#CO2_PPM]`
 
 It's important to remove de idx from the device configuration page! Otherwise espeasy will also send the co2 ppm value with nvalue=0.
