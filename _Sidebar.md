@@ -15,5 +15,6 @@
     * [Domoticz](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Domoticz)
     * [Home Assistant](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Home-Assistant)
     * [Homey](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Homey)
+    * [Loxone](https://github.com/arnemauer/Ducobox-ESPEasy-Plugin/wiki/Loxone)
 
 
