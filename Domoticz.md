@@ -280,7 +280,7 @@ The problem is espeasy sends all values with the parameter **svalue**=1234&nvalu
 **Workaround**
 Enable the Rules in ESPEasy and add this rule:
 Where:
-< DUCO_CO2_SENSOR> = Devicename of the MHZ19 unit in ESPEASY
+< DUCO_CO2_SENSOR> = Devicename of the co2 sensor unit in ESPEASY
 < DomoticsIP> = IP address of your domoticz server
 < port> = port used by your domoticz server
 < IDX> = The IDX of the device in Domoticz
