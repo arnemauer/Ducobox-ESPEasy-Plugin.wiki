@@ -280,13 +280,15 @@ The problem is espeasy sends all values with the parameter **svalue**=1234&nvalu
 **Workaround**
 Enable the Rules in ESPEasy and add this rule:
 Where:
-< DUCO_CO2_SENSOR> = Devicename of the co2 sensor unit in ESPEASY
-< DomoticsIP> = IP address of your domoticz server
-< port> = port used by your domoticz server
-< IDX> = The IDX of the device in Domoticz
+* **DUCO_CO2_SENSOR** = Devicename of the co2 sensor unit in ESPEASY
+* **DomoticzIP** = IP address of your domoticz server
+* **port** = port used by your domoticz server
+* **IDX** = The IDX of the device in Domoticz
 
-`on <DUCO_CO2_SENSOR>#CO2_PPM do
-  SendToHTTP,<DomoticsIP>,<port>,/json.htm?type=command&param=udevice&idx=<IDX>&nvalue=[DUCO_CO2_SENSOR#CO2_PPM]`
+> on **DUCO_CO2_SENSOR**#CO2_PPM do 
+> SendToHTTP,**DomoticsIP**,**port**,/json.htm?type=command&param=udevice&idx=**IDX**&nvalue=[**DUCO_CO2_SENSOR**#CO2_PPM]
+> endon
+
 
 It's important to remove de idx from the device configuration page! Otherwise espeasy will also send the co2 ppm value with nvalue=0.
 
