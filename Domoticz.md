@@ -285,8 +285,8 @@ Where:
 * **port** = port used by your domoticz server
 * **IDX** = The IDX of the device in Domoticz
 
-> on **DUCO_CO2_SENSOR**#CO2_PPM do 
-> SendToHTTP,**DomoticsIP**,**port**,/json.htm?type=command&param=udevice&idx=**IDX**&nvalue=[**DUCO_CO2_SENSOR**#CO2_PPM]
+> on **DUCO_CO2_SENSOR**#CO2_PPM do<br/>
+> SendToHTTP,**DomoticsIP**,**port**,/json.htm?type=command&param=udevice&idx=**IDX**&nvalue=[**DUCO_CO2_SENSOR**#CO2_PPM]  
 > endon
 
 
