@@ -18,3 +18,18 @@ Mogelijke oorzaken:
 Zie ook:
 https://www.reddit.com/r/esp8266/comments/9itox8/survey_did_you_get_a_150ma_regulator_on_your/
 https://www.letscontrolit.com/forum/viewtopic.php?t=6603
+
+
+## 4. De Network Tool kan geen verbinding maken met de Ducobox.
+
+* Brand het blauwe ledje als je de kabel hebt ingeplugd? Zo niet, controleer de kabel.
+* Wordt de kabel wel herkend door je pc? Zie apparaat beheer :
+![image](https://user-images.githubusercontent.com/268051/227467834-00adb8a9-04fb-4d1f-bb25-f6bc3bbaaf44.png)
+
+Zo niet, 
+- controleer of de kabel niet een power-only kabel is. Er zijn sommige goedkope kabels in omloop waarbij de data lijnen niet zijn aangesloten.
+- is er een onbekend apparaat in de apparaatlijst? Installeer de drivers: https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads
+
+* Gebruik putty (https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) of een andere seriële terminal om een seriele verbinding te starten. Gebruik de naam van compoort die je in apparaatbeheer terug kan vinden (bijvoorbeeld COM3) en baudrate 115200. Druk een aantal keer op enter totdat je een reactie krijgt.
+
+Als je de duco network tool hebt gestart zie je dan wel een rood ledje knipperen? Dat kan even duren en het knipperen is heel kort dus je moet goed blijven kijken.
