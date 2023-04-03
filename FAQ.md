@@ -23,7 +23,7 @@ https://www.letscontrolit.com/forum/viewtopic.php?t=6603
 ## 4. De Network Tool kan geen verbinding maken met de Ducobox.
 
 1. Brand het blauwe ledje als je de kabel hebt ingeplugd? Zo niet, controleer de kabel.
-2. Wordt de kabel wel herkend je pc? Zie apparaatbeheer (rechtermuisknop op de windows startmenu, klik op apparaatbeheer):
+2. Wordt de kabel wel herkend door je pc? Zie apparaatbeheer (rechtermuisknop op de windows startmenu, klik op apparaatbeheer):
 
 ![image](https://user-images.githubusercontent.com/268051/227467834-00adb8a9-04fb-4d1f-bb25-f6bc3bbaaf44.png)
 
