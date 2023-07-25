@@ -20,7 +20,16 @@ https://www.reddit.com/r/esp8266/comments/9itox8/survey_did_you_get_a_150ma_regu
 https://www.letscontrolit.com/forum/viewtopic.php?t=6603
 
 
-## 4. De Network Tool kan geen verbinding maken met de Ducobox.
+## 4. De plugin werkt niet zoals het moet
+Wanneer een plugin niet werkt zoals het moet kun je in de weblog kijken voor foutmeldingen/berichten.
+1. Om de weblog te activeren ga je naar het tabblad **Tools** -> **Advanced**. Zet "Web Log Level" op "debug" en klik op "Submit" om te gegevens op te slaan.
+2. Open een apart browserscherm en ga naar het tabblad **Tools** -> **Log**.
+3. In het andere browserscherm voer je de actie opnieuw uit. In het browserscherm met de weblog zie je nu berichten voorbij komen.
+4. Als je er niet uitkomt maak een issue aan op Github en post de volledige weblog.
+
+
+
+## 5. De Network Tool kan geen verbinding maken met de Ducobox.
 
 1. Brand het blauwe ledje als je de kabel hebt ingeplugd? Zo niet, controleer de kabel.
 2. Wordt de kabel wel herkend door je pc? Zie apparaatbeheer (rechtermuisknop op de windows startmenu, klik op apparaatbeheer):
