@@ -6,7 +6,7 @@
 |:--------------------------|:-------|:--------------------------------------------------|
 |1 - TX                     |RX      | TX => RX                                          |
 |2 - RX                     |TX      | RX => TX                                          |
-|3 - Ground (with resistor) |x       | Ground                                            |  
+|3 - Bootpin  |x       | with 1K resistor connected to boot0 of STM32F0x0, boot0 is connected with 2K resistor to pin 5 (vcc)                                           |  
 |4 - Ground                 |GND     | Ground connection                                 |
 |5 - 3.3v power             |x       | Power from ducobox (don't use)                    |
 
